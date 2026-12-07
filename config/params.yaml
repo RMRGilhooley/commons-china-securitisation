@@ -294,6 +294,10 @@ rq1:                                   # topic comparison (decision log 2026-11-
 
 timeseries:
   nu_min: 30
+  # If no stretch of the four-group series leaves nu_min residual df even at the smallest admissible lag
+  # order, the four-group tests are reported as not estimable (nu_min is not lowered) and the two-group
+  # VARs are reported in their place, labelled as such. Decision log 2026-12-07.
+  if_not_estimable: report_not_estimable_use_pairwise
   min_entries_per_group_month: 3       # else the group-month is missing (decision log 2026-11-27)
   max_missing_share: 0.10              # if any group exceeds it, all series use two-sitting-month periods
   interp_max_gap: 2                    # periods; linear interpolation in the main analysis (decision log 2026-11-27)
