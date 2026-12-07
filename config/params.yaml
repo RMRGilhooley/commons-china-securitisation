@@ -323,6 +323,10 @@ timeseries:
     wald_chi2: true
     hc3_f: true
     wild_bootstrap_B: 2000
+    # A directed test supports its hypothesis only if it rejects after Holm adjustment AND the sum of the
+    # tested lag coefficients is positive; a significant negative sum is "precedence without convergence".
+    # Decision log 2026-12-07.
+    support_requires_positive_sum: true
   holm_alpha: 0.05
   fdr_alpha: 0.05
 
