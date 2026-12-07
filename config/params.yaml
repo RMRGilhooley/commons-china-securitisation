@@ -196,6 +196,9 @@ leadscore:
     impose_null: true      # restricted (WCR): data rebuilt from the model without the tested term
   driscoll_kraay_bandwidth_min: 1      # >= eta
   random_slope_reml: true
+  # If the REML random-slope model does not converge: refit once with another optimiser, then report
+  # it as not estimated. The fixed-effects model stays primary for H3. Decision log 2026-12-07.
+  random_slope_on_nonconvergence: [refit_alternative_optimiser, report_not_estimated]
   # H3 covariates. Added 2026-11-27; see decision log entry of that date.
   covariates:
     three_way_marginal_pp: 20      # flag if (winner's share - third-placed share) <= 20 percentage points
@@ -295,7 +298,8 @@ timeseries:
     lag_criterion: HQ
     p_max: 12                # maximum lag in sitting months; also capped by nu_min (decision log 2026-11-27)
     lag_robustness: [AIC, BIC]
-    controls: [linear_trend, election_month_dummies, post_recess_dummy]
+    controls: [linear_trend, election_month_dummies, post_recess_dummy, labour_government]
+    labour_government_from: "2024-07-05"   # step dummy: 0 before, 1 from this date (decision log 2026-12-07)
   granger:
     wald_chi2: true
     hc3_f: true
@@ -316,3 +320,11 @@ robustness:
   evidence:
     question_runs: true      # R-EV1: an MP's consecutive questioning turns in a session joined into one entry
     min_words_low: 20        # R-EV2: evidence turns kept from 20 words (other arenas stay at corpus.min_words)
+  # Placebos (decision log 2026-12-07). Expected to find nothing; a rejection rate well above the nominal
+  # level is reported as evidence of a mechanical artefact. Placebo topics were dropped (no clean null).
+  placebo:
+    granger_circular_shift:        # each of the six directed tests, source series shifted in time
+      draws: 200                   # random offsets per test (seeded)
+      min_offset_periods: 12       # offsets at least this far from zero in either direction
+      alpha: 0.05                  # share of draws rejecting, unadjusted; expected about alpha
+    leadscore_label_permutation: true   # D shuffled across MPs within each quarter (Methodology)
