@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hansard-sec"
+version = "0.1.0"
+description = "Computational analysis of the securitisation of China in the House of Commons"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy", "pandas", "pyarrow", "pyyaml", "scipy", "statsmodels",
+  "scikit-learn", "tqdm", "lxml", "requests", "pdfplumber", "pysbd==0.3.4",
+]
+
+[project.optional-dependencies]
+embed = ["torch==2.5.1", "transformers==4.51.3"]   # see hpc/env/environment.yml (CUDA 12.1 wheel)
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

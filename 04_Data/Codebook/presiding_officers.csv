@@ -1,0 +1,16 @@
+person_id,name,office,start,end,source,note
+uk.org.publicwhip/person/10040,John Bercow,Speaker,2009-06-22,2019-11-04,https://members-api.parliament.uk/api/Members/17/Biography,official post dates (Members API)
+uk.org.publicwhip/person/10295,Lindsay Hoyle,Chairman of Ways and Means,2010-06-08,2019-11-04,https://members-api.parliament.uk/api/Members/467/Biography,official post dates (Members API)
+uk.org.publicwhip/person/10295,Lindsay Hoyle,Speaker,2019-11-04,,https://members-api.parliament.uk/api/Members/467/Biography,official post dates (Members API); in office
+uk.org.publicwhip/person/10190,Nigel Evans,First Deputy Chairman of Ways and Means,2010-06-08,2013-09-11,https://members-api.parliament.uk/api/Members/474/Biography,official post dates (Members API)
+uk.org.publicwhip/person/10190,Nigel Evans,Second Deputy Chairman of Ways and Means,2020-01-08,2024-05-30,https://members-api.parliament.uk/api/Members/474/Biography,official post dates (Members API)
+uk.org.publicwhip/person/10489,Dawn Primarolo,Second Deputy Chairman of Ways and Means,2010-06-08,2015-03-30,https://members-api.parliament.uk/api/Members/217/Biography,official post dates (Members API)
+uk.org.publicwhip/person/11534,Natascha Engel,Second Deputy Chairman of Ways and Means,2015-06-03,2017-05-03,https://members-api.parliament.uk/api/Members/1507/Biography,official post dates (Members API)
+uk.org.publicwhip/person/10348,Eleanor Laing,First Deputy Chairman of Ways and Means,2013-10-16,2019-11-06,https://members-api.parliament.uk/api/Members/36/Biography,official post dates (Members API)
+uk.org.publicwhip/person/10348,Eleanor Laing,Chairman of Ways and Means,2020-01-08,2024-05-30,https://members-api.parliament.uk/api/Members/36/Biography,official post dates (Members API); leave 2022-12-19 to 2023-03-06 and 2023-10-26 to 2024-03-31 per Wikipedia (Roger Gale covered; caught by the "Order." rule)
+uk.org.publicwhip/person/10648,Rosie Winterton,Second Deputy Chairman of Ways and Means,2017-06-28,2019-11-06,https://members-api.parliament.uk/api/Members/390/Biography,official post dates (Members API)
+uk.org.publicwhip/person/10648,Rosie Winterton,First Deputy Chairman of Ways and Means,2020-01-08,2024-05-30,https://members-api.parliament.uk/api/Members/390/Biography,official post dates (Members API)
+uk.org.publicwhip/person/25393,Judith Cummins,Acting Deputy Speaker,2021-07-19,2021-07-22,https://en.wikipedia.org/wiki/Judith_Cummins,"NOT an official post (absent from the Members API). Wikipedia: 'until the summer recess'; end date = assumed start of the 2021 summer recess"
+uk.org.publicwhip/person/25393,Judith Cummins,First Deputy Chairman of Ways and Means,2024-07-23,,https://members-api.parliament.uk/api/Members/4391/Biography,official post dates (Members API); in office
+uk.org.publicwhip/person/25354,Nusrat Ghani,Chairman of Ways and Means,2024-07-23,,https://members-api.parliament.uk/api/Members/4460/Biography,official post dates (Members API); in office
+uk.org.publicwhip/person/24809,Caroline Nokes,Second Deputy Chairman of Ways and Means,2024-07-23,,https://members-api.parliament.uk/api/Members/4048/Biography,official post dates (Members API); in office

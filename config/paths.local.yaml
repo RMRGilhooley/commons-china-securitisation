@@ -1,0 +1,10 @@
+# Mac profile (DISS_PROFILE=local). ${REPO} expands to the repo root.
+profile: local
+raw:        "${REPO}/04_Data/Sample/raw"
+interim:    "${REPO}/04_Data/Sample/interim"
+processed:  "${REPO}/04_Data/Sample/processed"
+models:     "${REPO}/04_Data/Sample/models"     # never populated on the Mac (no model runs locally)
+embeddings: "${REPO}/04_Data/Sample/embeddings"
+derived:    "${REPO}/04_Data/Derived"
+outputs:    "${REPO}/06_Outputs"
+logs:       "${REPO}/05_SRC/hpc/logs"

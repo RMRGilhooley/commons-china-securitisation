@@ -1,0 +1,169 @@
+# Phrase lists embedded by stage 30_embed (step "phrases") with the same model and settings as the
+# windows. Stage 40_retrieve reads the retrieval vectors; stage 50_axes reads the anchor vectors.
+#
+# status: draft  -> the phrase step refuses to run. Set to "final" only when the lists are settled,
+#                   with a dated decision-log entry. Any later change needs a new entry and a re-run;
+#                   the output records the SHA-256 of this file so stages 40/50 can detect a mismatch.
+status: final
+
+# Retrieval reference phrases, one list per topic (corpus.topics in params.yaml); pre-analysis plan
+# Appendix C.3. A window enters a topic corpus if its maximum cosine to any phrase for that topic is
+# >= tau*_c. Phrases name the topic only and are neutral in stance. Facet labels are comments only.
+retrieval:
+  china:
+    # state and government
+    - "The House is discussing the People's Republic of China and its government in Beijing."
+    - "This concerns the Chinese Communist Party and the policies of the Chinese state."
+    - "Members are debating the United Kingdom's relationship with China."
+    # trade and investment
+    - "This concerns trade between the United Kingdom and China and Chinese investment in Britain."
+    - "Members are discussing Chinese companies and their involvement in the British economy."
+    # technology and infrastructure
+    - "This concerns the role of Chinese technology firms such as Huawei in British infrastructure."
+    - "Members are discussing Chinese involvement in telecommunications, energy or nuclear projects in the UK."
+    # hong kong
+    - "The House is discussing Hong Kong and its relationship with the Chinese government."
+    - "This concerns British National (Overseas) passport holders and the situation in Hong Kong."
+    # xinjiang and tibet
+    - "This concerns the treatment of Uyghurs and other minorities in Xinjiang."
+    - "Members are discussing Tibet and the policies of the Chinese government there."
+    # taiwan and the region
+    - "This concerns Taiwan and its relations with the People's Republic of China."
+    - "Members are discussing China's activities in the South China Sea."
+    # chinese state activity in the uk
+    - "This concerns the activities of the Chinese state in the United Kingdom."
+    - "Members are discussing the Chinese embassy, consulates and officials in the United Kingdom."
+    # education
+    - "This concerns Chinese students and academic links between British and Chinese universities."
+  russia:
+    # state and government
+    - "The House is discussing Russia and its government in Moscow."
+    - "This concerns the Kremlin and the policies of the Russian state."
+    - "Members are debating the United Kingdom's relationship with Russia."
+    # ukraine and the region
+    - "This concerns Russia's actions in Ukraine and the wider region."
+    - "Members are discussing Russia's relations with its neighbours, including Georgia and the Baltic states."
+    # economy and energy
+    - "This concerns Russian energy supplies, trade and investment."
+    - "Members are discussing Russian money and assets in the United Kingdom."
+    # russian state activity in the uk
+    - "This concerns the activities of the Russian state in the United Kingdom."
+    - "Members are discussing the Salisbury poisonings and Russian activity on British soil."
+  germany:
+    # state and government
+    - "The House is discussing Germany and its government in Berlin."
+    - "Members are debating the United Kingdom's relationship with Germany."
+    # europe
+    - "This concerns Germany's role in the European Union and in European affairs."
+    - "Members are discussing Germany's position in negotiations with the United Kingdom."
+    # economy and trade
+    - "This concerns trade between the United Kingdom and Germany and German investment in Britain."
+    - "Members are discussing German companies and their activities in the British economy."
+    # defence and nato
+    - "This concerns Germany's defence policy and its role in NATO."
+  net_zero:
+    # targets and policy
+    - "The House is discussing the target of reaching net zero greenhouse gas emissions."
+    - "This concerns the Government's climate change policy and carbon budgets."
+    # energy transition
+    - "Members are discussing renewable energy and the transition away from fossil fuels."
+    - "This concerns decarbonising transport, housing and industry."
+    # climate impacts
+    - "This concerns the effects of climate change, including flooding, heat and extreme weather."
+    - "Members are discussing global warming and its consequences for the United Kingdom."
+    # international action
+    - "This concerns international climate negotiations, including the COP summits and the Paris Agreement."
+
+# Axis anchor statements (Methodology eq-axis-vector); pre-analysis plan Appendix C.4.
+# 20 full-sentence, topic-neutral candidates per pole. Overlap rule (decision log 2026-11-27): embed
+# the anchors alone; while |cos(w_A, w_B)| > axes.max_abs_cos_AB, remove the anchor whose removal most
+# reduces it, one at a time, ties broken by list order, keeping >= 15 per pole. Remove only, never
+# reword. If unmet at 15 per pole, keep the remaining set, report the final cosine, and make the
+# orthogonalised-axis specification primary. LIST ORDER MATTERS: do not reorder.
+axes:
+  A_favourability:
+    pos:
+      - "This state is a valued partner, and our relationship with it has brought real benefits to both sides."
+      - "We welcome the constructive approach this state has taken and look forward to deepening our cooperation."
+      - "Our friendship with this state rests on mutual respect, and it deserves to be strengthened further."
+      - "This state has shown itself to be a reliable partner, and we should build on that trust."
+      - "The relationship with this state offers great opportunities for trade, investment and shared prosperity."
+      - "I pay tribute to the people of this state, whose achievements deserve our admiration and respect."
+      - "We should welcome closer engagement with this state, which has much to offer our country."
+      - "This state has been a positive force in its region, and we should recognise its contribution."
+      - "Our ties with this state are warm and long-standing, and they continue to grow stronger."
+      - "The Government are right to seek a closer partnership with this state for the benefit of both peoples."
+      - "This state has acted in good faith, and we should respond with openness and goodwill."
+      - "Cooperation with this state on shared challenges has been productive, and it should be encouraged."
+      - "We have much to learn from this state, and our exchanges with it have been genuinely valuable."
+      - "This state is a natural partner for our country, and we should treat it as such."
+      - "The visit was a great success, reflecting the strength and warmth of our relations with this state."
+      - "This state has kept its commitments, and that record deserves recognition in this House."
+      - "Our universities and businesses have benefited greatly from their links with this state."
+      - "We should approach this state as a friend, with confidence in the value of our relationship."
+      - "The progress this state has made is remarkable, and we should support its continued success."
+      - "A stronger relationship with this state is firmly in our national interest, and I welcome it."
+    neg:
+      - "The conduct of this state has been deeply disappointing, and our relationship with it has suffered as a result."
+      - "This state cannot be trusted to keep its word, and we should not pretend otherwise."
+      - "I condemn the behaviour of this state, which falls far short of the standards we expect."
+      - "The record of this state on human rights is shameful, and it deserves the strongest criticism."
+      - "We should be under no illusion about the character of this state and its government."
+      - "This state has repeatedly broken its commitments, and our dealings with it should reflect that."
+      - "The actions of this state are unacceptable, and the Government should say so plainly."
+      - "Our relationship with this state has deteriorated badly, and I see little prospect of improvement."
+      - "This state treats its own people with contempt, and that should shape how we engage with it."
+      - "I have no confidence in the assurances given by this state, whose record speaks for itself."
+      - "The behaviour of this state is an affront to the values this House holds dear."
+      - "We should not reward this state with closer ties while it behaves in this manner."
+      - "This state has shown bad faith at every turn, and we should be far more sceptical of it."
+      - "The government of this state is corrupt and unaccountable, and we should say so clearly."
+      - "I deplore the way this state has treated those who have spoken out against it."
+      - "Engagement with this state has brought us little but disappointment and broken promises."
+      - "This state does not share our values, and our relationship should reflect that reality."
+      - "The conduct of this state toward its neighbours has been bullying and wholly unacceptable."
+      - "We must stop pretending that this state is a friend when its actions show otherwise."
+      - "The regime in this state deserves our condemnation, not our praise or our partnership."
+  B_securitisation:
+    pos:
+      - "This poses a direct threat to the security of our nation, and we must act now before it is too late."
+      - "The danger here is existential, and ordinary measures will not be enough to protect the British people."
+      - "We cannot afford to wait; this threat demands an urgent and exceptional response from the Government."
+      - "Our national security is at stake, and the House must give the Government the powers it needs."
+      - "This is a clear and present danger to our country, and complacency would be a grave mistake."
+      - "The security services have warned that the threat is growing, and we must treat it as an emergency."
+      - "If we fail to act decisively, the consequences for our national security could be catastrophic."
+      - "This is one of the most serious threats our country has faced, and it requires extraordinary measures."
+      - "We must defend our critical infrastructure against this threat, whatever the cost to normal business."
+      - "The time for debate has passed; the Government must take emergency action to protect our security."
+      - "This is a matter of national survival, and it must be placed above every other consideration."
+      - "Every weakness in our defences is being exploited, and we must close those vulnerabilities without delay."
+      - "The scale of the threat justifies measures that would not be acceptable in ordinary circumstances."
+      - "We are facing a sustained threat to our institutions, and it must be met with the full force of the state."
+      - "Every day of inaction leaves our country more exposed to a danger that grows more severe."
+      - "This threat strikes at the heart of our democracy, and we must mobilise every resource to counter it."
+      - "The risk to our people is grave and immediate, and it must be treated as a matter of national security."
+      - "We must be prepared to suspend business as usual, because the threat to our security is too great."
+      - "This danger will only escalate unless the Government acts with urgency and resolve to confront it."
+      - "Our safety depends on recognising this threat for what it is and responding without hesitation."
+    neg:
+      - "This is a routine matter of policy that can be handled through the usual processes of government."
+      - "The issue raises ordinary questions of administration, and existing arrangements are adequate to deal with it."
+      - "There is no need for urgency here; the matter can be considered carefully in the normal way."
+      - "This is a technical question best left to officials and the relevant regulators to resolve."
+      - "The Government will continue to manage this issue through the established channels, as they always have."
+      - "These are normal policy choices on which reasonable Members may differ, and they deserve calm debate."
+      - "Nothing about this matter requires special powers; the ordinary law and procedures are sufficient."
+      - "The issue should be dealt with on its merits, through the usual consultation and scrutiny."
+      - "This is a question of practical detail, and I look forward to working through it in committee."
+      - "We should approach this matter in a measured way, as part of the ordinary business of the House."
+      - "The arrangements in place are working as intended, and no exceptional response is called for."
+      - "This is a matter for routine departmental oversight rather than for any extraordinary intervention."
+      - "The issue is one of ordinary economic and administrative management, like many others before the House."
+      - "I see no reason to depart from the normal processes in considering how best to proceed."
+      - "The proper course is to review the evidence in the usual way and report back to the House."
+      - "This question can be settled through the normal give and take of policy discussion."
+      - "The matter is well understood, and the existing framework provides all the tools we require."
+      - "Officials are handling the detail in the ordinary course of business, and I will update Members in due course."
+      - "This is not a crisis; it is a manageable issue that the usual procedures are designed to address."
+      - "We can deal with this sensibly and proportionately, without any need for special measures."

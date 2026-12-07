@@ -1,0 +1,857 @@
+datadotparl_id,start,end,start_precision,end_precision,end_rule,source,confidence,minister,evidence_ref
+1198,2010-05-01,2012-09-11,inferred,year,True,wikipedia_biography,medium,Secretary of State for Education (Michael Gove),David Evennett (rev 1388176967)
+126,2010-05-01,2011-05-01,inferred,unknown,True,wikipedia_biography,medium,Foreign Secretary (William Hague),Keith Simpson (politician) (rev 1378210847)
+126,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+126,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+1393,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+1439,2010-05-12,2012-02-03,day,day,False,wikipedia_biography,high,Deputy Prime Minister (Nick Clegg),Norman Lamb (rev 1378208544)
+1453,2010-05-28,2014-07-16,day,day,False,wikipedia_biography,high,Secretary of State for Work and Pensions (Iain Duncan Smith),Andrew Selous (rev 1379962443)
+1453,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+1453,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+1466,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+1487,2010-05-01,2011-10-31,inferred,inferred,False,wikipedia_biography,medium,Secretary of State for Defence (Liam Fox),Tobias Ellwood (rev 1378142627)
+1487,2011-10-01,2013-10-31,month,inferred,False,wikipedia_biography,medium,"Minister for Europe, FCO (David Lidington)",Tobias Ellwood (rev 1378142627)
+1487,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+1487,2013-10-01,2014-07-21,month,unknown,True,wikipedia_biography,high,Secretary of State for Health (Jeremy Hunt),Tobias Ellwood (rev 1378142627)
+1487,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+1497,2010-05-12,2010-12-09,day,day,False,wikipedia_biography,high,Secretary of State for Energy and Climate Change,Jenny Willott (rev 1381204079)
+1497,2010-10-02,2011-10-02,event,rule,True,news_event,medium,,https://www.libdemvoice.org/the-liberal-democrat-parliamentary-private-secretaries-21398.html
+1513,2010-05-01,2011-05-01,inferred,unknown,True,wikipedia_biography,low,Deputy Prime Minister (Nick Clegg),Jo Swinson (rev 1384129580)
+1513,2010-10-02,2011-10-02,event,rule,True,news_event,medium,,https://www.libdemvoice.org/the-liberal-democrat-parliamentary-private-secretaries-21398.html
+1513,2010-11-01,2012-02-29,month,inferred,False,wikipedia_biography,medium,Business Secretary (Vince Cable),Jo Swinson (rev 1384129580)
+1513,2012-02-01,2012-09-30,month,inferred,False,wikipedia_biography,medium,Deputy Prime Minister (Nick Clegg),Jo Swinson (rev 1384129580)
+1518,2010-09-01,2012-09-30,month,inferred,False,wikipedia_biography,medium,Minister responsible for Government Policy (Oliver Letwin),David Burrowes (rev 1383001354)
+1518,2012-09-11,2014-07-14,day,day,False,wikipedia_biography,high,"Secretary of State for Environment, Food and Rural Affairs (Owen Paterson)",David Burrowes (rev 1383001354)
+1518,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+1518,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+1522,2010-10-01,2011-10-01,month,unknown,True,wikipedia_biography,high,Minister of State for Europe and NATO (David Lidington),Adam Holloway (rev 1372347314)
+1522,2010-10-28,2011-10-31,event,event,False,news_event,medium,,https://huffingtonpost.co.uk/amp/entry/adam-holloway-resignation-euro_n_1063702
+1522,2020-01-01,2021-01-01,year,unknown,True,wikipedia_biography,high,"Secretary of State for Housing, Communities and Local Government (Robert Jenrick)",Adam Holloway (rev 1372347314)
+1526,2010-05-01,2011-05-01,inferred,unknown,True,wikipedia_biography,medium,Chancellor of the Exchequer (George Osborne),Greg Hands (rev 1377025822)
+1534,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+1534,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+1539,2010-05-01,2014-07-21,inferred,year,True,wikipedia_biography,high,"Secretary of State for Justice, later Minister without Portfolio (Kenneth Clarke)",Ben Wallace (politician) (rev 1376898564)
+1539,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+1539,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+1544,2010-05-01,2012-09-11,inferred,inferred,True,wikipedia_biography,medium,Secretary of State for International Development,"Mark Lancaster, Baron Lancaster of Kimbolton (rev 1382720454)"
+1551,2010-06-01,2011-10-24,inferred,day,False,wikipedia_biography,high,"Owen Paterson, Secretary of State for Northern Ireland",Stewart Jackson (rev 1383376041)
+1551,2016-07-22,2017-06-08,day,day,False,wikipedia_biography,high,Secretary of State for Exiting the European Union (David Davis),Stewart Jackson (rev 1383376041)
+1551,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+1556,2010-01-01,2011-01-01,year,unknown,True,wikipedia_biography,high,"Secretary of State for Culture, Media and Sport (Jeremy Hunt)",Rob Wilson (rev 1378250032)
+1556,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+1556,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+1559,2022-02-08,2022-07-08,day,day,False,wikipedia_biography,high,Prime Minister (Boris Johnson),James Duddridge (rev 1378132195)
+1566,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+1566,2012-09-01,2013-09-01,month,unknown,True,wikipedia_biography,high,Secretary of State for Wales (David Jones),Daniel Kawczynski (rev 1383383198)
+1566,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+1566,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+1567,2012-09-11,2014-11-04,day,day,False,wikipedia_biography,high,Chief Secretary to the Treasury (Danny Alexander),Lorely Burt (rev 1376644469)
+1567,2012-09-12,2013-10-14,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html | https://www.gov.uk/government/news/press-briefing-afternoon-4-september-2013
+1570,2007-01-01,2010-11-16,year,year,True,wikipedia_biography,low,Ministry of Justice,Lynda Waltho (rev 1381344454)
+1574,2009-06-08,2010-05-06,day,day,False,wikipedia_biography,high,Prime Minister (Gordon Brown),Anne Snelgrove (rev 1378250939)
+1579,2007-01-01,2010-11-16,year,year,True,wikipedia_biography,low,Chief Secretary to the Treasury,Mary Creagh (rev 1374541245)
+1585,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+1605,2010-05-01,2011-05-01,inferred,unknown,True,wikipedia_biography,medium,Home Secretary (Theresa May),Edward Timpson (rev 1385508636)
+1606,2010-05-01,2011-05-01,inferred,unknown,True,wikipedia_biography,high,Leader of the House of Commons and Lord Privy Seal (Sir George Young),John Howell (politician) (rev 1378376561)
+1606,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+1606,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+161,2008-10-01,2010-05-31,month,month,False,wikipedia_biography,low,"Minister, Department for Business, Enterprise and Regulatory Reform (Stephen Timms)",Stephen Pound (rev 1378207711)
+3909,2024-07-19,2026-06-11,month,month,False,wikipedia_ministry,high,Ministry of Defence,Starmer ministry (rev 1386043305)
+3922,2010-01-01,2011-01-01,year,unknown,True,wikipedia_biography,medium,Minister of State for Northern Ireland (Hugo Swire),Conor Burns (rev 1376169162)
+3922,2010-01-01,2012-07-10,year,day,False,wikipedia_biography,high,Secretary of State for Northern Ireland (Owen Paterson),Conor Burns (rev 1376169162)
+3922,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3922,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+3922,2017-06-28,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+3926,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3926,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3926,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3927,2010-09-16,2011-09-16,event,rule,True,news_event,medium,,https://www.actonw3.com/shared/conmarymacleod007.htm
+3927,2012-09-11,2013-09-12,event,rule,True,news_event,medium,,https://www.chiswickw4.com/shared/conmarymacleod11.htm | https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3927,2013-09-01,2014-09-01,month,unknown,True,wikipedia_biography,high,Culture Secretary (Maria Miller),Mary Macleod (rev 1378324235)
+3927,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3929,2012-01-01,2013-10-31,year,inferred,False,wikipedia_biography,medium,Minister for Sport and Tourism (Hugh Robertson),Simon Kirby (rev 1378355716)
+3929,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://brightonandhovenews.org/2012/09/12/brighton-mp-becomes-ministerial-aide | https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3929,2013-10-01,2014-08-31,month,inferred,False,wikipedia_biography,medium,"Minister of State, Foreign and Commonwealth Office (Hugh Robertson)",Simon Kirby (rev 1378355716)
+3929,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3929,2014-08-01,2015-05-06,month,unknown,True,wikipedia_biography,high,Secretary of State for Health (Jeremy Hunt),Simon Kirby (rev 1378355716)
+3933,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3935,2011-10-28,2012-10-28,day,unknown,True,wikipedia_biography,high,"Minister of State for Further Education, Skills and Lifelong Learning (John Hayes)",Mel Stride (rev 1383488985)
+3935,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3935,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+3936,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3937,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+3937,2011-01-12,2011-12-17,day,day,False,wikipedia_biography,high,"Secretary of State for Transport (Philip Hammond, later Justine Greening)",Aidan Burley (rev 1373167075)
+3938,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+3940,2015-06-01,2016-06-01,month,unknown,True,wikipedia_biography,high,Immigration Minister (James Brokenshire),Craig Whittaker (rev 1349837888)
+3940,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3940,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+3945,2010-11-01,2011-10-14,inferred,inferred,False,wikipedia_biography,medium,Minister of State for Further Education (John Hayes),Sajid Javid (rev 1372160409)
+3945,2011-10-14,2012-09-30,day,inferred,False,wikipedia_biography,high,Chancellor of the Exchequer (George Osborne),Sajid Javid (rev 1372160409)
+3946,2010-05-12,2012-09-11,day,day,False,wikipedia_biography,high,Chief Secretary to the Treasury (Danny Alexander),Gordon Birtwistle (rev 1347927763)
+3946,2010-10-02,2011-10-02,event,rule,True,news_event,medium,,https://www.libdemvoice.org/the-liberal-democrat-parliamentary-private-secretaries-21398.html
+3948,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3948,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+3951,2010-10-02,2011-10-02,event,rule,True,news_event,medium,,https://www.libdemvoice.org/the-liberal-democrat-parliamentary-private-secretaries-21398.html
+3951,2011-08-16,2012-09-05,day,day,False,wikipedia_biography,high,Secretary of State for Energy and Climate Change,Duncan Hames (rev 1374050747)
+3951,2012-09-05,2015-03-30,day,day,False,wikipedia_biography,high,Deputy Prime Minister (Nick Clegg),Duncan Hames (rev 1374050747)
+3951,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3953,2022-06-13,2022-09-05,day,unknown,True,wikipedia_biography,high,Attorney General's Office,Jason McCartney (politician) (rev 1385700742)
+3953,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Levelling Up, Housing and Communities (Simon Clarke)",Truss ministry (rev 1373072544)
+3955,2012-09-01,2013-09-01,month,unknown,True,wikipedia_biography,high,"Michael Gove, Secretary of State for Education",Gavin Barwell (rev 1376108004)
+3955,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3960,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3960,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+3967,2010-10-02,2011-10-02,event,rule,True,news_event,medium,,https://www.libdemvoice.org/the-liberal-democrat-parliamentary-private-secretaries-21398.html
+3968,2014-01-09,2014-12-12,day,day,False,wikipedia_biography,high,Secretary of State for Energy and Climate Change (Ed Davey),Stephen Lloyd (rev 1370643530)
+3969,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3969,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+3970,2014-07-01,2015-05-31,inferred,inferred,False,wikipedia_biography,medium,Financial Secretary to the Treasury (David Gauke),Gareth Johnson (rev 1378400613)
+3970,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3970,2015-05-01,2015-05-06,inferred,unknown,True,wikipedia_biography,medium,Paymaster General (Matt Hancock),Gareth Johnson (rev 1378400613)
+3970,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3970,2017-06-28,2017-07-31,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+3970,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+3970,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+3971,2012-10-15,2014-12-31,day,inferred,True,wikipedia_biography,medium,Minister for Europe (David Lidington),Charlie Elphicke (rev 1380232550)
+3971,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3971,2014-01-01,2015-01-01,year,unknown,True,wikipedia_biography,medium,Secretary of State for Work and Pensions (Iain Duncan Smith),Charlie Elphicke (rev 1380232550)
+3974,2011-10-01,2012-10-01,month,unknown,True,wikipedia_biography,high,Secretary of State for Defence (Philip Hammond),Claire Perry O'Neill (rev 1380993517)
+3974,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3979,2010-05-01,2012-07-31,inferred,month,False,wikipedia_biography,high,"Francis Maude, Cabinet Office Minister","Angie Bray, Baroness Bray of Coln (rev 1379558772)"
+3979,2011-07-28,2012-07-31,event,event,False,news_event,medium,,https://www.actonw3.com/shared/eapol012.htm
+3980,2012-09-01,2013-10-31,inferred,month,False,wikipedia_biography,medium,Prime Minister (David Cameron),Sam Gyimah (rev 1380862243)
+3980,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3983,2012-09-01,2013-09-01,month,unknown,True,wikipedia_biography,high,Chancellor of the Exchequer (George Osborne),Amber Rudd (rev 1387987001)
+3983,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3985,2014-07-18,2015-05-06,day,unknown,True,wikipedia_biography,high,Chancellor of the Exchequer (George Osborne),Robert Halfon (rev 1380623266)
+3985,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3986,2012-09-10,2013-09-10,day,unknown,True,wikipedia_biography,high,Secretary of State for Northern Ireland (Theresa Villiers),Damian Collins (rev 1386093520)
+3986,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3986,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3987,2014-07-01,2015-05-06,month,unknown,True,wikipedia_biography,high,Minister of State for Education (Nick Gibb),Rehman Chishti (rev 1371463969)
+3987,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3987,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3988,2012-09-01,2013-10-31,month,inferred,False,wikipedia_biography,medium,Minister of State for International Development (Alan Duncan),Ben Gummer (rev 1378353586)
+3988,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3988,2013-10-01,2014-07-31,month,inferred,False,wikipedia_biography,medium,Secretary of State for Education (Michael Gove),Ben Gummer (rev 1378353586)
+3988,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3988,2014-07-01,2015-05-06,inferred,unknown,True,wikipedia_biography,medium,Nicky Morgan,Ben Gummer (rev 1378353586)
+3989,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3989,2018-01-22,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+3989,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+3990,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+3990,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3990,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+3992,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3992,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3992,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+3992,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+3993,2010-05-01,2011-05-01,month,unknown,True,wikipedia_biography,high,Attorney General (Dominic Grieve),Jessica Lee (rev 1385735921)
+3993,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3993,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+3994,2014-07-01,2015-05-31,month,inferred,False,wikipedia_biography,high,Minister of State for the Armed Forces (Mark Francois),Andrew Bingham (rev 1378434634)
+3994,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3994,2015-05-29,2016-07-13,day,day,False,wikipedia_biography,high,Secretary of State for International Development (Justine Greening),Andrew Bingham (rev 1378434634)
+3994,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3995,2010-01-01,2011-01-01,year,unknown,True,wikipedia_biography,high,Schools Minister (Nick Gibb),Nick Boles (rev 1371436186)
+3996,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+3996,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3996,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3997,2010-11-01,2012-09-30,month,inferred,False,wikipedia_biography,medium,Minister of State for Transport (Theresa Villiers),Alec Shelbrooke (rev 1386591566)
+3997,2012-09-01,2013-09-01,month,unknown,True,wikipedia_biography,high,Minister of State for Northern Ireland (Mike Penning),Alec Shelbrooke (rev 1386591566)
+3997,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3997,2014-01-01,2015-01-01,year,unknown,True,wikipedia_biography,medium,Foreign Office,Alec Shelbrooke (rev 1386591566)
+3997,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+3997,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+3998,2010-11-01,2012-09-30,month,inferred,False,wikipedia_biography,medium,Minister of State for Energy and Climate Change (Charles Hendry),Mark Menzies (rev 1378400655)
+3998,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+3998,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+4004,2013-10-15,2014-10-14,event,event,False,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/ | https://thepinknews.com/2014/10/14/gay-mp-resigns-as-pps-to-vote-against-palestinian-statehood
+4004,2015-05-01,2017-06-30,inferred,inferred,False,wikipedia_biography,high,Secretary of State for Transport,Mike Freer (rev 1380940289)
+4004,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4004,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4006,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4008,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4014,2010-11-17,2011-11-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2010-11-17
+4014,2011-09-01,2012-09-01,month,unknown,True,wikipedia_biography,high,"Mark Hoban, Financial Secretary to the Treasury",Alok Sharma (rev 1376094325)
+4014,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4015,2013-10-01,2015-05-31,month,inferred,False,wikipedia_biography,medium,Secretary of State for Transport (Patrick McLoughlin),Iain Stewart (politician) (rev 1380052201)
+4015,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4015,2015-05-01,2016-07-31,inferred,inferred,False,wikipedia_biography,medium,Secretary of State for Scotland (David Mundell),Iain Stewart (politician) (rev 1380052201)
+4015,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4015,2016-07-01,2016-07-12,month,unknown,True,wikipedia_biography,high,Secretary of State for International Trade (Liam Fox),Iain Stewart (politician) (rev 1380052201)
+4015,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4016,2012-01-01,2015-11-23,year,year,True,wikipedia_biography,high,Home Secretary (Theresa May),George Hollingbery (rev 1378400490)
+4016,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4016,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4016,2016-01-01,2016-07-12,year,year,True,wikipedia_biography,high,Prime Minister (Theresa May),George Hollingbery (rev 1378400490)
+4016,2016-07-17,2017-06-07,event,rule,True,news_event,medium,,https://www.gov.uk/government/news/new-ministerial-and-government-appointments-announced-on-july-17-2016 | https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4016,2017-06-28,2018-06-21,event,event,False,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://uk.news.yahoo.com/minister-greg-hands-quits-over-governments-backing-third-104700424.html
+4017,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+4019,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4020,2010-05-01,2011-05-01,inferred,unknown,True,wikipedia_biography,medium,Minister for Climate Change (Greg Barker),George Freeman (politician) (rev 1384658416)
+4021,2015-05-01,2015-05-06,inferred,unknown,True,wikipedia_biography,medium,Chancellor of the Exchequer,Chris Skidmore (rev 1386716118)
+4021,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4022,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4022,2016-07-01,2017-06-30,month,month,False,wikipedia_biography,high,Secretary of State for Northern Ireland,Oliver Colvile (rev 1364306812)
+4022,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4023,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4024,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4025,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4025,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4027,2010-09-01,2011-09-01,month,unknown,True,wikipedia_biography,high,"David Willetts, Universities and Science Minister",Nicky Morgan (rev 1378400398)
+4030,2024-09-03,2025-04-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2024-09-03
+4032,2012-07-23,2013-09-12,event,rule,True,news_event,medium,,https://www.gov.uk/government/news/parliamentary-private-secretary-for-minister-for-the-cabinet-office-appointed | https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4032,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4032,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4032,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4033,2010-11-01,2014-07-31,month,inferred,False,wikipedia_biography,high,Minister of State for Immigration (Damian Green),David Rutley (rev 1378400517)
+4033,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4033,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4033,2014-07-01,2015-05-06,inferred,unknown,True,wikipedia_biography,high,Foreign Office (David Lidington),David Rutley (rev 1378400517)
+4033,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4033,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4041,2010-09-01,2012-07-31,month,month,False,wikipedia_biography,medium,Secretary of State for Wales (Cheryl Gillan),Glyn Davies (politician) (rev 1373194738)
+4041,2016-07-01,2019-12-31,month,month,False,wikipedia_biography,medium,Secretary of State for Wales (Alun Cairns),Glyn Davies (politician) (rev 1373194738)
+4041,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4041,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4043,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4044,2015-01-01,2015-05-06,year,unknown,True,wikipedia_biography,high,Minister without Portfolio and Deputy Chairman of the Conservative Party (Robert Halfon),Andrew Stephenson (rev 1384129509)
+4044,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4044,2016-07-01,2016-07-12,month,unknown,True,wikipedia_biography,high,Foreign Secretary (Boris Johnson),Andrew Stephenson (rev 1384129509)
+4044,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4045,2015-01-28,2015-05-11,day,day,False,wikipedia_biography,high,"Secretary of State for Business, Innovation and Skills (Vince Cable)",Ian Swales (rev 1387163184)
+4048,2014-07-01,2015-11-23,month,year,True,wikipedia_biography,high,"Minister for Disabled People, DWP (Mark Harper)",Caroline Nokes (rev 1378400305)
+4048,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4051,2012-09-01,2013-09-01,month,unknown,True,wikipedia_biography,medium,Secretary of State for Communities and Local Government (Eric Pickles),John Glen (politician) (rev 1356454216)
+4051,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4051,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4051,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4051,2016-07-01,2016-07-12,month,unknown,True,wikipedia_biography,high,Chancellor of the Exchequer (Philip Hammond),John Glen (politician) (rev 1356454216)
+4051,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4052,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4052,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4052,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4053,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4053,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4055,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4055,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4057,2010-05-01,2014-08-31,inferred,month,False,wikipedia_biography,medium,"Leader of the House of Lords and Chancellor of the Duchy of Lancaster (Lord Strathclyde, then successor Lord Hill of Oareford)",Nigel Adams (rev 1374178685)
+4057,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4057,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+4060,2010-01-01,2011-01-01,year,unknown,True,wikipedia_biography,high,"Minister for Housing and Local Government (Grant Shapps), DCLG; followed Shapps to Cabinet Office in 2012",Jake Berry (rev 1374187527)
+4060,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4060,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4060,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4067,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4067,2015-05-01,2015-05-06,month,unknown,True,wikipedia_biography,high,Secretary of State for Health (Jeremy Hunt),Steve Brine (rev 1388044261)
+4067,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4072,2014-07-01,2015-05-06,event,rule,True,news_event,medium,,https://www.theexeterdaily.co.uk/node/21115 | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4072,2014-07-22,2015-05-06,day,unknown,True,wikipedia_biography,high,Minister of State for Transport (John Hayes),Neil Parish (rev 1369876766)
+4075,2015-01-01,2016-07-12,year,year,True,wikipedia_biography,high,Foreign Secretary (Philip Hammond),Chris Pincher (rev 1362070977)
+4075,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4078,2012-09-01,2013-09-01,month,unknown,True,wikipedia_biography,high,"Department for Business, Innovation and Skills (David Willetts)",Paul Uppal (rev 1378400681)
+4078,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4078,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+4079,2012-01-01,2013-01-01,year,unknown,True,wikipedia_biography,high,Minister of State for Transport (Simon Burns),Julian Sturdy (rev 1378400368)
+4079,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4079,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4080,2012-09-10,2014-07-31,day,inferred,False,wikipedia_biography,high,Financial Secretary to the Treasury (Greg Clark),David Mowat (rev 1378400310)
+4080,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4080,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4080,2014-07-01,2015-05-06,inferred,unknown,True,wikipedia_biography,medium,Cabinet Office (Greg Clark),David Mowat (rev 1378400310)
+4081,2014-01-01,2014-07-31,month,inferred,False,wikipedia_biography,high,"Greg Barker, Minister of State for Energy and Climate Change","Graham Evans, Baron Evans of Rainow (rev 1379557064)"
+4081,2014-07-01,2015-05-06,month,unknown,True,wikipedia_biography,medium,"Michael Fallon, Secretary of State for Defence","Graham Evans, Baron Evans of Rainow (rev 1379557064)"
+4081,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4081,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4081,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4084,2010-11-01,2011-11-01,month,unknown,True,wikipedia_biography,medium,Minister for Employment (Chris Grayling),Esther McVey (rev 1387599452)
+4089,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4091,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4091,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4092,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4092,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4093,2014-01-01,2015-11-23,year,year,True,wikipedia_biography,high,Minister of State for Trade and Investment (Lord Livingston),Stephen McPartland (rev 1378400404)
+4093,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4094,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4094,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+4096,2011-08-01,2012-08-01,event,rule,True,news_event,medium,,https://markpack.org.uk/13902/the-liberal-democrat-parliamentary-private-secretaries
+4096,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://markpack.org.uk/34631/new-liberal-democrat-pps-line-up | https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4098,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4098,2012-10-01,2013-10-01,inferred,unknown,True,wikipedia_biography,medium,M... (name cut off in the extracted sentence),Thérèse Coffey (rev 1375275501)
+4098,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+410,2008-10-04,2010-05-11,day,day,False,wikipedia_biography,high,Prime Minister (Gordon Brown),Jon Trickett (rev 1378210705)
+4100,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4100,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4101,2012-09-11,2014-01-09,day,day,False,wikipedia_biography,high,Secretary of State for Energy and Climate Change (Ed Davey),Steve Gilbert (rev 1378173451)
+4101,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://markpack.org.uk/34631/new-liberal-democrat-pps-line-up | https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4105,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4107,2012-01-01,2013-01-01,year,unknown,True,wikipedia_biography,high,"Minister of State for Employment (Mark Hoban), Department for Work and Pensions",Harriett Baldwin (rev 1378712102)
+4107,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4107,2013-10-15,2014-07-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html
+4108,2011-10-01,2012-09-30,month,inferred,False,wikipedia_biography,medium,Minister of State for Northern Ireland (Hugo Swire),Gavin Williamson (rev 1380797358)
+4108,2012-09-01,2013-10-31,month,inferred,False,wikipedia_biography,medium,Secretary of State for Transport (Patrick McLoughlin),Gavin Williamson (rev 1380797358)
+4108,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4108,2013-10-01,2016-07-12,month,inferred,True,wikipedia_biography,medium,Prime Minister (David Cameron),Gavin Williamson (rev 1380797358)
+4108,2013-10-07,2015-05-06,event,rule,True,news_event,medium,,https://www.gov.uk/government/news/ministerial-appointments-7-october-2013 | https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4108,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4114,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4115,2011-01-01,2013-12-31,year,year,True,wikipedia_biography,high,Minister for Trade and Investment (Lord Green),Margot James (rev 1385042620)
+4115,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4115,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4115,2014-01-01,2015-11-23,year,year,True,wikipedia_biography,high,Leader of the House of Commons (William Hague),Margot James (rev 1385042620)
+4116,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4118,2010-09-01,2012-12-31,month,year,True,wikipedia_biography,high,Minister of State for International Development (Sir Alan Duncan),Julian Smith (politician) (rev 1365343985)
+4118,2012-01-01,2015-05-31,year,month,False,wikipedia_biography,high,Secretary of State for International Development (Justine Greening),Julian Smith (politician) (rev 1365343985)
+4118,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4118,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4134,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4134,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4134,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4135,2014-07-22,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4135,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4135,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4135,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4135,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4141,2010-09-01,2010-11-16,month,unknown,True,wikipedia_biography,medium,Baroness Warsi (ministerial office not stated),Eric Ollerenshaw (rev 1378282947)
+4141,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4141,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4142,2012-09-01,2013-09-01,month,unknown,True,wikipedia_biography,high,Minister for Immigration (Mark Harper),Guy Opperman (rev 1379241988)
+4142,2012-09-12,2013-09-12,event,rule,True,news_event,medium,,https://www.conservativehome.com/thetorydiary/2012/09/which-mps-have-been-made-parliamentary-private-secretaries.html
+4142,2013-10-15,2015-05-06,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2013/10/five-new-members-of-the-no-10-policy-board-and-the-full-pps-list-can-now-be-revealed.html | https://www.conservativehome.com/parliament/2014/07/reshuffle-continued-the-full-list-of-every-pps.html | https://whitehousecomms.com/blog/2014/07/23/ministerial-bag-carrier-or-valuable-eyes-and-ears/
+4249,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4320,2015-02-01,2015-05-31,month,inferred,False,wikipedia_biography,medium,Minister of State for Employment (Esther McVey),Robert Jenrick (rev 1386755670)
+4320,2015-05-01,2016-07-31,month,inferred,False,wikipedia_biography,high,Lord Chancellor and Secretary of State for Justice (Michael Gove),Robert Jenrick (rev 1386755670)
+4320,2015-11-24,2016-07-12,event,rule,True,news_event,medium,,https://whorunsbritain.blogs.lincoln.ac.uk/2015/11/24/list-of-parliamentary-private-secretaries-a-reply-from-no-10
+4320,2016-07-01,2016-07-12,month,unknown,True,wikipedia_biography,high,Lord Chancellor and Secretary of State for Justice (Liz Truss),Robert Jenrick (rev 1386755670)
+4320,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4320,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4358,2016-01-01,2016-07-12,year,unknown,True,wikipedia_biography,high,"Department for Business, Energy and Industrial Strategy",Wendy Morton (rev 1365343454)
+4358,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4358,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4361,2017-06-28,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4362,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4362,2017-06-28,2018-06-27,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4362,2019-01-01,2019-06-20,month,unknown,True,wikipedia_biography,medium,Home Secretary,Edward Argar (rev 1383108681)
+4366,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4369,2016-07-01,2016-07-12,month,unknown,True,wikipedia_biography,high,Minister of State for Immigration (Robert Goodwill),Tom Pursglove (rev 1370726005)
+4369,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4369,2017-06-28,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4372,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4376,2018-01-01,2018-06-27,year,unknown,True,wikipedia_biography,medium,Wales Office ministers (Stuart Andrew and Nick Bourne),Chris Davies (Conservative politician) (rev 1324475491)
+4376,2018-01-22,2018-06-27,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4380,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4380,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4384,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4384,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4384,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4384,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4384,2021-09-01,2022-09-01,inferred,unknown,True,wikipedia_biography,medium,Deputy Prime Minister (Dominic Raab),Mike Wood (Conservative politician) (rev 1378273143)
+4398,2018-01-01,2018-07-09,month,day,False,wikipedia_biography,high,Department for Transport,Chris Green (politician) (rev 1385180248)
+4398,2018-01-22,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4398,2019-08-01,2019-12-31,month,inferred,True,wikipedia_biography,medium,Department for Education,Chris Green (politician) (rev 1385180248)
+4398,2019-12-01,2019-12-11,inferred,unknown,True,wikipedia_biography,medium,Leader of the House of Lords and Lord Privy Seal (Baroness Evans),Chris Green (politician) (rev 1385180248)
+4398,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4398,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4399,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4399,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4401,2016-07-01,2016-07-12,month,unknown,True,wikipedia_biography,high,"junior ministers, Department for Transport",Victoria Prentis (rev 1386647881)
+4401,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4401,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4401,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4406,2018-01-22,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4407,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://eveshamobserver.co.uk/?p=47132 | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4410,2018-01-01,2019-01-01,month,unknown,True,wikipedia_biography,high,Ministry of Justice,Julian Knight (politician) (rev 1378273271)
+4410,2018-01-22,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4410,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4411,2020-01-01,2022-04-27,year,year,True,wikipedia_biography,high,Leader of the House of Commons (Jacob Rees-Mogg),Lucy Allan (politician) (rev 1373137825)
+4411,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4412,2023-12-01,2024-07-03,month,unknown,True,wikipedia_biography,high,Secretary of State for Scotland (Alister Jack),Lisa Cameron (rev 1385132548)
+4414,2017-11-01,2018-01-31,month,month,False,wikipedia_biography,high,Leader of the House of Lords (Baroness Evans),Paul Scully (rev 1378273259)
+4423,2017-06-28,2018-12-08,event,event,False,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://spectator.com/article/more-resignation-trouble-on-the-horizon-for-may-as-vote-approaches
+4423,2017-12-08,2018-12-08,event,event,False,news_event,medium,,https://nzherald.co.nz/world/theresa-mays-grip-looks-weak-as-brexit-deal-vote-nears/QOL3PGNKR2VKUXLDXDGKTZQYUM
+4423,2018-01-01,2018-12-08,year,day,False,wikipedia_biography,high,Secretary of State for Defence (Gavin Williamson),Will Quince (rev 1365053001)
+4438,2016-09-01,2022-07-06,event,event,False,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html | https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4438,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Prime Minister (Rishi Sunak),Sunak ministry (rev 1380574861)
+4438,2022-10-25,2024-06-25,day,day,False,wikipedia_biography,high,Prime Minister (Rishi Sunak),Craig Williams (British politician) (rev 1373938838)
+4439,2017-06-28,2018-06-27,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4439,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4439,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4439,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4439,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4441,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4442,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4442,2017-07-01,2018-08-31,month,month,False,wikipedia_biography,high,Department for Work and Pensions,Huw Merriman (rev 1366667237)
+4442,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4447,2018-01-01,2019-01-01,month,unknown,True,wikipedia_biography,high,"Ministerial team, Department of Health and Social Care",Maggie Throup (rev 1387020686)
+4447,2018-01-22,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4447,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4450,2017-06-28,2019-07-23,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4451,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4451,2019-07-01,2019-07-23,inferred,unknown,True,wikipedia_biography,low,Cabinet Office,Kevin Foster (politician) (rev 1378160340)
+4452,2019-08-01,2019-12-11,month,unknown,True,wikipedia_biography,high,Department of Health and Social Care,Steve Double (rev 1373891917)
+4452,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4454,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4454,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4455,2016-07-01,2017-06-30,inferred,inferred,False,wikipedia_biography,medium,Minister of State for Schools (Nick Gibb),Seema Kennedy (rev 1379241632)
+4455,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4455,2017-06-27,2019-04-04,day,day,False,wikipedia_biography,high,Prime Minister (Theresa May),Seema Kennedy (rev 1379241632)
+4455,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4459,2020-02-01,2020-09-30,month,month,False,wikipedia_biography,high,Secretary of State for International Development (Anne-Marie Trevelyan),Flick Drummond (rev 1354853003)
+4459,2020-09-01,2020-09-30,inferred,unknown,True,wikipedia_biography,medium,Department for Work and Pensions (Thérèse Coffey),Flick Drummond (rev 1354853003)
+4459,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4459,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4459,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4460,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4460,2017-07-01,2018-01-21,month,unknown,True,wikipedia_biography,high,Home Office,Nus Ghani (rev 1382563344)
+4474,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4474,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4474,2019-06-01,2019-12-31,month,month,False,wikipedia_biography,medium,"Secretary of State for Environment, Food and Rural Affairs (Michael Gove)",Kevin Hollinrake (rev 1378273074)
+4474,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4474,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4475,2015-05-01,2015-05-06,inferred,unknown,True,wikipedia_biography,low,Ministers of the Treasury,Suella Braverman (rev 1382307431)
+4475,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4476,2021-09-01,2022-09-01,month,unknown,True,wikipedia_biography,high,Department of Health and Social Care,James Davies (politician) (rev 1366240593)
+4476,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Chief Secretary to the Treasury (Edward Argar),Truss ministry (rev 1373072544)
+4481,2018-01-01,2018-12-31,year,inferred,True,wikipedia_biography,high,Department for Education,Alex Chalk (rev 1386902975)
+4481,2018-01-01,2019-05-31,year,inferred,False,wikipedia_biography,high,Secretary of State for Health and Social Care,Alex Chalk (rev 1386902975)
+4481,2018-01-22,2019-07-23,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4481,2019-05-01,2019-07-23,month,unknown,True,wikipedia_biography,high,Secretary of State for Defence (Penny Mordaunt),Alex Chalk (rev 1386902975)
+4483,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4484,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4484,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4487,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4487,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4489,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4490,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4490,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4490,2021-09-01,2022-07-31,month,month,False,wikipedia_biography,high,Chief Whip,Andrea Jenkyns (rev 1369288297)
+4492,2019-08-01,2019-12-11,day,unknown,True,wikipedia_biography,high,Secretary of State for Transport (Grant Shapps),Maria Caulfield (rev 1386082526)
+4494,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4494,2017-06-28,2018-06-27,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4494,2018-09-01,2018-09-17,month,unknown,True,wikipedia_biography,high,Home Secretary (Sajid Javid),Simon Hoare (rev 1382382778)
+4496,2017-06-28,2018-07-16,event,event,False,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://www.thelondoneconomic.com/news/another-one-bites-the-dust-treasury-pps-scott-mann-latest-to-quit-over-chequers-deal-95185/
+4496,2018-01-01,2018-07-16,inferred,day,False,wikipedia_biography,high,HM Treasury,Scott Mann (politician) (rev 1376310852)
+4496,2020-01-01,2020-04-08,month,unknown,True,wikipedia_biography,high,Secretary of State for Education (Gavin Williamson),Scott Mann (politician) (rev 1376310852)
+4497,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4497,2017-07-01,2018-01-31,month,inferred,False,wikipedia_biography,medium,Department for International Development,Michael Tomlinson (rev 1378273004)
+4497,2018-01-01,2018-11-13,month,inferred,False,wikipedia_biography,medium,Secretary of State for International Development (Penny Mordaunt),Michael Tomlinson (rev 1378273004)
+4497,2018-11-13,2019-06-20,day,unknown,True,wikipedia_biography,high,Secretary of State for Exiting the European Union (Dominic Raab),Michael Tomlinson (rev 1378273004)
+4498,2018-01-01,2018-09-30,month,inferred,False,wikipedia_biography,medium,Department for Work and Pensions,Ranil Jayawardena (rev 1360149434)
+4498,2018-01-22,2018-11-15,event,event,False,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://uk.news.yahoo.com/quit-government-since-2017-general-110722168.html
+4498,2018-09-01,2018-11-30,month,month,False,wikipedia_biography,high,Ministry of Justice,Ranil Jayawardena (rev 1360149434)
+4503,2017-06-01,2017-06-07,event,rule,True,news_event,medium,,https://en.wikipedia.org/wiki/Chris_Philp
+4503,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4503,2018-01-22,2019-01-22,day,unknown,True,wikipedia_biography,high,"Secretary of State for Housing, Communities and Local Government (Sajid Javid)",Chris Philp (rev 1386605753)
+4503,2019-08-01,2019-12-11,month,unknown,True,wikipedia_biography,high,Chancellor of the Exchequer (Sajid Javid),Chris Philp (rev 1386605753)
+4507,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4507,2017-06-28,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4509,2018-01-22,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4512,2019-12-12,2020-10-22,event,event,False,news_event,medium,,https://uk.news.yahoo.com/caroline-ansell-resigns-government-aide-075000209.html
+4513,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4513,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4517,2016-07-01,2016-07-12,month,unknown,True,wikipedia_biography,high,Paymaster General and Minister for the Cabinet Office (Ben Gummer),Lucy Frazer (rev 1378161831)
+4517,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4517,2017-06-28,2018-01-21,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html
+4519,2017-06-28,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4519,2018-01-01,2018-09-17,month,unknown,True,wikipedia_biography,high,"Health Secretary, then Foreign Secretary (Jeremy Hunt)",James Cartlidge (rev 1382718481)
+4519,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4522,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4522,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4522,2018-09-01,2019-06-20,month,unknown,True,wikipedia_biography,high,DEFRA ministerial team,Rebecca Pow (rev 1369557978)
+4524,2016-07-01,2017-06-30,month,inferred,False,wikipedia_biography,medium,Department for Work and Pensions ministerial team,Peter Heaton-Jones (rev 1378349365)
+4524,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4524,2017-06-01,2019-07-31,month,month,False,wikipedia_biography,high,Secretary of State for Work and Pensions (David Gauke),Peter Heaton-Jones (rev 1378349365)
+4524,2017-06-28,2018-06-27,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4526,2018-01-01,2019-01-01,month,unknown,True,wikipedia_biography,high,Department for Education,David Warburton (rev 1384320989)
+4526,2018-01-22,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4527,2016-07-01,2017-06-30,month,inferred,False,wikipedia_biography,medium,International Trade Minister (Greg Hands),Helen Whately (rev 1386646059)
+4527,2016-09-01,2017-06-07,event,rule,True,news_event,medium,,https://powerbase.info/index.php/UK_Government_Parliamentary_Private_Secretaries_2016_Conservatives | https://www.conservativehome.com/parliament/2016/09/the-full-pps-list-one-third-leavers-one-third-women-and-ninety-per-cent-may-supporters.html
+4527,2017-06-01,2018-01-31,inferred,inferred,False,wikipedia_biography,medium,Secretary of State for Education and Minister for Women and Equalities (Justine Greening),Helen Whately (rev 1386646059)
+4527,2017-06-28,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4527,2018-01-01,2018-09-17,month,unknown,True,wikipedia_biography,high,Minister without Portfolio and Conservative Party chairman (Brandon Lewis),Helen Whately (rev 1386646059)
+4528,2017-06-28,2019-01-22,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4528,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4528,2019-08-04,2019-12-16,day,day,False,wikipedia_biography,high,Prime Minister (Boris Johnson),James Heappey (rev 1354718075)
+4530,2017-06-28,2018-09-17,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html
+4531,2017-06-28,2018-11-15,event,event,False,news_event,medium,,https://www.conservativehome.com/parliament/2017/06/parliamentary-private-secretaries-full-list.html | https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://uk.news.yahoo.com/quit-government-since-2017-general-110722168.html
+4531,2018-01-01,2018-11-15,month,day,False,wikipedia_biography,high,Secretary of State for Defence (Gavin Williamson),Anne-Marie Trevelyan (rev 1378273025)
+458,2007-06-28,2010-05-11,day,day,False,wikipedia_biography,high,Chancellor of the Exchequer (Alistair Darling),Ann Coffey (rev 1354123994)
+4589,2018-01-01,2018-07-15,month,day,False,wikipedia_biography,high,Foreign and Commonwealth Office,Robert Courts (rev 1381570039)
+4589,2018-01-22,2018-07-15,event,event,False,news_event,medium,,https://www.conservativehome.com/parliament/2018/01/list-of-ppss.html | https://uk.news.yahoo.com/brexit-theresa-may-suffers-eighth-155300801.html
+4589,2019-08-01,2019-12-11,month,unknown,True,wikipedia_biography,high,"Secretary of State for Environment, Food and Rural Affairs (Theresa Villiers)",Robert Courts (rev 1381570039)
+4592,2018-06-28,2018-09-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2018-06-28
+4592,2018-09-18,2019-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2018-09-18
+4592,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4593,2018-09-18,2019-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2018-09-18
+4593,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4593,2019-12-01,2019-12-11,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4593,2019-12-16,2021-09-16,day,day,False,wikipedia_biography,high,Prime Minister (Boris Johnson),Trudy Harrison (rev 1378303667)
+4600,2018-08-31,2019-07-23,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4601,2018-02-01,2018-12-31,month,inferred,True,wikipedia_biography,high,"Department for Digital, Culture, Media and Sport (Matt Hancock, later Jeremy Wright)",Andrew Bowie (rev 1379052122)
+4601,2018-12-29,2019-07-24,day,day,False,wikipedia_biography,high,Prime Minister (Theresa May),Andrew Bowie (rev 1379052122)
+4603,2024-07-18,2025-07-18,day,unknown,True,wikipedia_biography,high,Business Secretary (Jonathan Reynolds),Preet Kaur Gill (rev 1380559814)
+4603,2024-07-19,2025-09-11,month,month,False,wikipedia_ministry,high,Department for Business and Trade,Starmer ministry (rev 1386043305)
+4604,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4606,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4608,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4608,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4608,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4608,2021-11-01,2022-06-20,month,unknown,True,wikipedia_biography,high,Foreign Office,John Lamont (rev 1376634075)
+4613,2018-06-28,2018-09-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2018-06-28
+4613,2018-09-18,2019-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2018-09-18
+4613,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4613,2019-07-26,2021-09-16,day,day,False,wikipedia_biography,high,Prime Minister (Boris Johnson),Alex Burghart (rev 1387529986)
+4613,2019-07-26,2019-12-11,event,rule,True,news_event,medium,,https://en.wikipedia.org/wiki/Alex_Burghart
+4618,2024-07-17,2025-09-07,day,day,False,wikipedia_biography,high,Prime Minister (Keir Starmer),Liz Twist (rev 1386492418)
+4618,2024-07-17,2025-09-11,month,month,False,wikipedia_ministry,high,Prime Minister,Starmer ministry (rev 1386043305)
+4619,2018-08-31,2019-02-20,day,day,False,wikipedia_biography,high,Leader of the House of Lords,Alister Jack (rev 1376094030)
+4619,2018-08-31,2019-06-20,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4622,2018-09-01,2019-07-23,month,unknown,True,wikipedia_biography,high,Cabinet Office,Luke Graham (politician) (rev 1388329873)
+4625,2018-03-28,2019-03-31,event,event,False,news_event,medium,,https://www.eastrennews.co.uk/news/17500500.paul-masterton-mp-looked-conscience-deciding-quit-ministerial-aide-brexit-mutiny
+4625,2018-09-01,2019-03-31,month,month,False,wikipedia_biography,high,Home Office ministerial team,Paul Masterton (rev 1378306388)
+4627,2019-06-21,2019-07-23,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2019-06-21
+4635,2018-06-01,2019-06-01,month,unknown,True,wikipedia_biography,high,"Ministry of Housing, Communities and Local Government ministerial team",Eddie Hughes (British politician) (rev 1378306485)
+4639,2018-08-31,2019-07-23,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4639,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4639,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4639,2021-09-01,2021-11-30,month,inferred,False,wikipedia_biography,high,Foreign Secretary (Liz Truss),Bim Afolami (rev 1388274208)
+4639,2021-11-01,2022-02-28,month,month,False,wikipedia_biography,high,"Secretary of State for Digital, Culture, Media and Sport (Nadine Dorries)",Bim Afolami (rev 1388274208)
+4643,2018-08-31,2019-07-23,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4643,2018-09-01,2019-09-30,month,inferred,False,wikipedia_biography,high,Department for Education,Jack Brereton (rev 1379765293)
+4643,2019-09-01,2020-01-31,month,day,False,wikipedia_biography,high,Department for Exiting the European Union,Jack Brereton (rev 1379765293)
+4643,2020-02-01,2021-02-01,inferred,unknown,True,wikipedia_biography,medium,Secretary of State for Defence,Jack Brereton (rev 1379765293)
+4643,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4643,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4643,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4643,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4650,2019-01-01,2019-07-23,month,unknown,True,wikipedia_biography,high,Department for Work and Pensions,Colin Clark (politician) (rev 1385865068)
+4654,2024-07-19,2025-07-19,month,unknown,True,wikipedia_ministry,high,Northern Ireland Office,Starmer ministry (rev 1386043305)
+4659,2019-07-01,2019-07-23,inferred,inferred,True,wikipedia_biography,medium,"Northern Ireland Office, Wales Office and Scotland Office",Andrew Lewer (rev 1381645122)
+4659,2019-12-01,2020-12-31,inferred,month,False,wikipedia_biography,medium,Home Office,Andrew Lewer (rev 1381645122)
+4659,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4668,2018-06-28,2018-09-17,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2018-06-28
+4668,2018-09-18,2019-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2018-09-18
+4668,2019-09-01,2020-02-29,month,month,False,wikipedia_biography,high,"Sajid Javid, Chancellor of the Exchequer","Rachel Maclean, Baroness Maclean of Redditch (rev 1384502681)"
+4668,2019-09-23,2019-12-11,event,rule,True,news_event,medium,,https://redditchstandard.co.uk/?p=72631
+4668,2020-03-01,2020-04-08,inferred,unknown,True,wikipedia_biography,medium,Home Office,"Rachel Maclean, Baroness Maclean of Redditch (rev 1384502681)"
+4669,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4669,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4674,2018-08-01,2019-07-23,month,unknown,True,wikipedia_biography,high,Foreign and Commonwealth Office ministerial team,Vicky Ford (rev 1377402747)
+4674,2018-08-31,2019-07-23,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4675,2019-01-01,2019-06-30,month,inferred,False,wikipedia_biography,medium,Ministry of Justice,Kirstene Hair (rev 1381421801)
+4675,2019-06-01,2019-07-23,inferred,unknown,True,wikipedia_biography,medium,Secretary of State for Scotland (David Mundell),Kirstene Hair (rev 1381421801)
+4679,2018-08-01,2019-07-31,month,month,False,wikipedia_biography,high,"Ministers at the Department for Business, Energy and Industrial Strategy",Neil O'Brien (rev 1378404554)
+4679,2018-08-31,2019-07-23,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2018/08/pps-mini-shuffle-six-changes-in-the-line-up.html
+4679,2019-08-01,2019-12-11,month,unknown,True,wikipedia_biography,high,Justice Minister (Robert Buckland),Neil O'Brien (rev 1378404554)
+4679,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4679,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4680,2018-09-01,2019-01-31,month,inferred,False,wikipedia_biography,medium,HM Treasury,Gillian Keegan (rev 1384751560)
+4680,2019-01-01,2019-05-31,month,inferred,False,wikipedia_biography,medium,Secretary of State for Defence,Gillian Keegan (rev 1384751560)
+4680,2019-05-01,2019-09-30,month,inferred,False,wikipedia_biography,medium,Home Secretary,Gillian Keegan (rev 1384751560)
+4680,2019-09-01,2019-12-11,month,unknown,True,wikipedia_biography,high,Secretary of State for Health and Social Care,Gillian Keegan (rev 1384751560)
+4681,2019-01-01,2019-07-23,month,unknown,True,wikipedia_biography,high,"Ministerial team, Department for Environment, Food and Rural Affairs",Bob Seely (rev 1357558215)
+4739,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Secretary of State for Work and Pensions (Chloe Smith),Truss ministry (rev 1373072544)
+4739,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Environment, Food and Rural Affairs (Thérèse Coffey)",Sunak ministry (rev 1380574861)
+4739,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Department for Environment, Food and Rural Affairs",Sunak ministry (rev 1380574861)
+4739,2023-01-01,2024-01-01,year,unknown,True,wikipedia_biography,high,Chancellor of the Exchequer (Jeremy Hunt),Jerome Mayhew (rev 1383902461)
+4745,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4745,2022-06-13,2022-09-05,day,unknown,True,wikipedia_biography,high,Foreign Secretary (Liz Truss),Rob Butler (politician) (rev 1380733177)
+4746,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Wales (Robert Buckland),Truss ministry (rev 1373072544)
+4746,2022-10-01,2022-10-24,month,unknown,True,wikipedia_biography,high,Secretary of State for Scotland and Secretary of State for Wales,Robin Millar (politician) (rev 1378353736)
+4746,2022-10-01,2023-06-30,month,month,False,wikipedia_ministry,high,Secretary of State for Scotland (Alister Jack),Sunak ministry (rev 1380574861)
+4746,2022-10-01,2023-06-30,month,month,False,wikipedia_ministry,high,Secretary of State for Wales (David TC Davies),Sunak ministry (rev 1380574861)
+4749,2022-01-01,2024-07-04,year,inferred,False,wikipedia_biography,high,Ministry of Defence,Ian Levy (rev 1368704165)
+4749,2022-04-01,2022-09-05,month,inferred,True,wikipedia_biography,medium,Cabinet Office,Ian Levy (rev 1368704165)
+4749,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Defence (Ben Wallace),Truss ministry (rev 1373072544)
+4749,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Defence (Ben Wallace),Sunak ministry (rev 1380574861)
+4750,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Department for Business, Energy and Industrial Strategy",Truss ministry (rev 1373072544)
+4750,2022-10-01,2024-01-31,month,month,False,wikipedia_ministry,high,"Department for Business, Energy and Industrial Strategy",Sunak ministry (rev 1380574861)
+4750,2023-01-16,2024-01-16,event,event,False,news_event,medium,,https://uk.news.yahoo.com/tory-deputy-chairs-resign-rebelling-180316619.html
+4752,2022-02-01,2022-09-30,month,inferred,False,wikipedia_biography,medium,"Department for Environment, Food and Rural Affairs",Mark Jenkinson (rev 1371661036)
+4752,2023-02-01,2024-02-01,month,unknown,True,wikipedia_biography,high,Scotland Office,Mark Jenkinson (rev 1371661036)
+4754,2021-07-06,2022-07-06,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4754,2022-09-01,2022-09-05,month,unknown,True,wikipedia_biography,high,Cabinet Office,Peter Gibson (politician) (rev 1378173147)
+4754,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Cabinet Office,Truss ministry (rev 1373072544)
+4754,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Chancellor of the Duchy of Lancaster (Oliver Dowden),Sunak ministry (rev 1380574861)
+4756,2022-02-11,2022-07-08,day,day,False,wikipedia_biography,high,Minister without Portfolio and Minister of State,Brendan Clarke-Smith (rev 1379155731)
+4757,2022-07-01,2022-09-30,month,month,False,wikipedia_biography,high,Cabinet Office,Shaun Bailey (MP) (rev 1386496751)
+4757,2022-09-01,2024-06-30,month,month,False,wikipedia_biography,high,Home Office,Shaun Bailey (MP) (rev 1386496751)
+4757,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Home Office,Truss ministry (rev 1373072544)
+4757,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Home Office,Sunak ministry (rev 1380574861)
+4758,2022-06-01,2022-09-05,month,unknown,True,wikipedia_biography,high,Ministry of Justice ministers (Mike Wood and Julie Marson),Cherilyn Mackrory (rev 1377286727)
+4758,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Foreign, Commonwealth and Development Office",Truss ministry (rev 1373072544)
+4758,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Foreign, Commonwealth and Development Office",Sunak ministry (rev 1380574861)
+4759,2020-04-01,2021-04-01,month,unknown,True,wikipedia_biography,high,Foreign and Commonwealth Office,Joy Morrissey (rev 1380355436)
+4759,2020-10-01,2021-10-01,month,unknown,True,wikipedia_biography,medium,Deputy Prime Minister and Secretary of State for Justice (Dominic Raab),Joy Morrissey (rev 1380355436)
+4759,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4759,2022-02-08,2022-07-08,day,day,False,wikipedia_biography,high,Prime Minister,Joy Morrissey (rev 1380355436)
+4761,2021-09-01,2022-07-06,month,day,False,wikipedia_biography,high,Department for Education,David Johnston (British politician) (rev 1368724863)
+4761,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Department for Work and Pensions,Truss ministry (rev 1373072544)
+4761,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Levelling Up, Housing and Communities and Minister for Intergovernmental Relations (Michael Gove)",Sunak ministry (rev 1380574861)
+4761,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Department for Levelling Up, Housing and Communities",Sunak ministry (rev 1380574861)
+4762,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,President for COP26 (Alok Sharma),Truss ministry (rev 1373072544)
+4762,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Secretary of State for Scotland (Alister Jack),Truss ministry (rev 1373072544)
+4762,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Chief Secretary to the Treasury (John Glen),Sunak ministry (rev 1380574861)
+4763,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4763,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4763,2022-02-01,2022-07-31,month,inferred,False,wikipedia_biography,high,Leader of the House of Commons (Mark Spencer),Fay Jones (politician) (rev 1388331909)
+4763,2022-09-01,2022-10-31,month,month,False,wikipedia_biography,high,Deputy Prime Minister (Thérèse Coffey),Fay Jones (politician) (rev 1388331909)
+4763,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Deputy Prime Minister (Thérèse Coffey),Truss ministry (rev 1373072544)
+4766,2022-11-29,2023-11-29,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-11-29
+4767,2021-09-01,2022-06-13,month,inferred,False,wikipedia_biography,medium,"Ministerial team, Ministry of Defence",James Sunderland (politician) (rev 1380660121)
+4767,2022-06-13,2022-09-05,day,unknown,True,wikipedia_biography,high,"Secretary of State for Environment, Food and Rural Affairs (George Eustice)",James Sunderland (politician) (rev 1380660121)
+4767,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Secretary of State for Health and Social Care (Thérèse Coffey),Truss ministry (rev 1373072544)
+4767,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for the Home Department (Suella Braverman),Sunak ministry (rev 1380574861)
+4768,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4768,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4768,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4768,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4768,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4771,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Northern Ireland (Chris Heaton-Harris),Truss ministry (rev 1373072544)
+4771,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Northern Ireland Office,Truss ministry (rev 1373072544)
+4771,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Northern Ireland (Chris Heaton-Harris),Sunak ministry (rev 1380574861)
+4774,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4774,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4774,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4774,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4774,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4774,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Chancellor of the Exchequer (Jeremy Hunt),Truss ministry (rev 1373072544)
+4774,2022-09-26,2022-10-24,day,unknown,True,wikipedia_biography,high,Chancellor of the Exchequer (Kwasi Kwarteng),Mark Fletcher (politician) (rev 1372822406)
+4774,2023-01-01,2024-01-01,year,unknown,True,wikipedia_biography,medium,Chancellor of the Exchequer (Jeremy Hunt),Mark Fletcher (politician) (rev 1372822406)
+4780,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4780,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4780,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4780,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4780,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4780,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,"Chancellor of the Duchy of Lancaster, Minister for Intergovernmental Relations and Minister for Equalities (Nadhim Zahawi)",Truss ministry (rev 1373072544)
+4780,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Minister for the Cabinet Office and Paymaster General (Chris Philp),Truss ministry (rev 1373072544)
+4781,2022-06-13,2022-09-05,day,unknown,True,wikipedia_biography,high,Home Office ministerial team,Luke Evans (politician) (rev 1386496978)
+4781,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Business, Energy and Industrial Strategy (Jacob Rees-Mogg)",Truss ministry (rev 1373072544)
+4781,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Business, Energy and Industrial Strategy (Grant Shapps)",Sunak ministry (rev 1380574861)
+4784,2022-02-01,2022-09-05,month,unknown,True,wikipedia_biography,high,"Department for Levelling Up, Housing and Communities",Duncan Baker (rev 1376530155)
+4784,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Department for Health and Social Care,Truss ministry (rev 1373072544)
+4784,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Department for Health and Social Care,Sunak ministry (rev 1380574861)
+4785,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Minister without Portfolio and Chairman of the Conservative Party (Sir Jake Berry),Truss ministry (rev 1373072544)
+4785,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Minister without Portfolio and Chairman of the Conservative Party (Nadhim Zahawi),Sunak ministry (rev 1380574861)
+4785,2022-10-03,2022-10-24,day,unknown,True,wikipedia_biography,high,Minister without Portfolio and Chairman of the Conservative Party (Jake Berry),Ben Spencer (politician) (rev 1385128488)
+4787,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4787,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4787,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4787,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Attorney General for England and Wales and Advocate General for Northern Ireland (Michael Ellis),Truss ministry (rev 1373072544)
+4787,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Work and Pensions (Mel Stride),Sunak ministry (rev 1380574861)
+4789,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Secretary of State for Transport (Anne-Marie Trevelyan),Truss ministry (rev 1373072544)
+4791,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4792,2022-02-01,2022-09-05,month,unknown,True,wikipedia_biography,high,"Secretary of State for Digital, Culture, Media and Sport (Nadine Dorries)",Paul Bristow (rev 1386066773)
+4792,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Digital, Culture, Media and Sport (Michelle Donelan)",Truss ministry (rev 1373072544)
+4792,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Digital, Culture, Media and Sport (Michelle Donelan)",Sunak ministry (rev 1380574861)
+4793,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4793,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Secretary of State for Education (Kit Malthouse),Truss ministry (rev 1373072544)
+4795,2020-02-01,2021-02-01,month,unknown,True,wikipedia_biography,high,"Ministry of Housing, Communities and Local Government",Natalie Elphicke (rev 1371056328)
+4795,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4798,2021-09-01,2022-03-31,month,inferred,False,wikipedia_biography,high,Department for Work and Pensions,Gareth Bacon (rev 1374368892)
+4798,2022-01-01,2022-09-05,year,year,True,wikipedia_biography,medium,Lord Chancellor and Secretary of State for Justice (Brandon Lewis),Gareth Bacon (rev 1374368892)
+4798,2022-03-15,2022-07-31,day,inferred,False,wikipedia_biography,high,"Minister of State for Brexit Opportunities and Government Efficiency (Jacob Rees-Mogg), Cabinet Office",Gareth Bacon (rev 1374368892)
+4798,2022-07-07,2022-09-05,day,unknown,True,wikipedia_biography,high,Chancellor of the Duchy of Lancaster (Kit Malthouse),Gareth Bacon (rev 1374368892)
+4798,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Ministry of Justice,Truss ministry (rev 1373072544)
+4798,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Lord Chancellor and Secretary of State for Justice (Dominic Raab),Sunak ministry (rev 1380574861)
+4800,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4800,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4800,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Department for Digital, Culture, Media and Sport",Truss ministry (rev 1373072544)
+4800,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Department for Digital, Culture, Media and Sport",Sunak ministry (rev 1380574861)
+4800,2022-11-09,2023-11-09,event,rule,True,news_event,medium,,https://simonbaynes.co.uk/node/6032
+4801,2022-09-01,2022-09-05,month,unknown,True,wikipedia_biography,high,Department for Transport,Anthony Browne (politician) (rev 1386059777)
+4801,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Department for Transport,Truss ministry (rev 1373072544)
+4802,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4802,2020-06-01,2021-09-30,month,inferred,False,wikipedia_biography,medium,Department for International Trade and Women and Equalities (Liz Truss),Suzanne Webb (rev 1349531549)
+4802,2021-09-01,2022-09-30,month,inferred,False,wikipedia_biography,medium,Secretary of State for Defence (Ben Wallace),Suzanne Webb (rev 1349531549)
+4802,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Prime Minister (Liz Truss),Truss ministry (rev 1373072544)
+4802,2022-09-06,2022-10-25,day,day,False,wikipedia_biography,high,Prime Minister (Liz Truss),Suzanne Webb (rev 1349531549)
+4802,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Education (Gillian Keegan),Sunak ministry (rev 1380574861)
+4803,2021-01-01,2021-09-20,month,inferred,False,wikipedia_biography,high,Home Office ministerial team,Paul Holmes (Conservative politician) (rev 1375915872)
+4803,2021-09-20,2022-01-03,day,unknown,True,wikipedia_biography,high,Home Secretary (Priti Patel),Paul Holmes (Conservative politician) (rev 1375915872)
+4803,2023-09-01,2023-11-30,month,inferred,False,wikipedia_biography,medium,"Secretary of State for Levelling Up, Housing and Communities (Michael Gove)",Paul Holmes (Conservative politician) (rev 1375915872)
+4803,2023-11-01,2024-07-03,month,unknown,True,wikipedia_biography,high,Foreign Secretary (David Cameron),Paul Holmes (Conservative politician) (rev 1375915872)
+4804,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4804,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4804,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4804,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4804,2022-06-13,2022-09-05,day,unknown,True,wikipedia_biography,high,Home Secretary (Priti Patel),Gagan Mohindra (rev 1388297313)
+4804,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Foreign, Commonwealth and Development Affairs (James Cleverly)",Truss ministry (rev 1373072544)
+4804,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Foreign, Commonwealth and Development Affairs (James Cleverly)",Sunak ministry (rev 1380574861)
+4805,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4805,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4806,2020-03-01,2022-07-06,month,day,False,wikipedia_biography,high,Rishi Sunak (Chancellor of the Exchequer),Claire Coutinho (rev 1374928113)
+4807,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Ministry of Defence,Truss ministry (rev 1373072544)
+4807,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Ministry of Defence,Sunak ministry (rev 1380574861)
+4808,2020-02-01,2022-07-31,month,month,False,wikipedia_biography,high,Secretary of State for Scotland (Alister Jack),Ruth Edwards (rev 1378139280)
+4808,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4808,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Cabinet Office,Sunak ministry (rev 1380574861)
+4811,2024-07-19,2025-05-16,month,month,False,wikipedia_ministry,high,Deputy Prime Minister,Starmer ministry (rev 1386043305)
+4811,2024-07-19,2025-05-16,month,month,False,wikipedia_ministry,high,"Ministry of Housing, Communities and Local Government",Starmer ministry (rev 1386043305)
+4812,2021-11-01,2022-09-05,month,unknown,True,wikipedia_biography,high,"Foreign, Commonwealth & Development Office",Dean Russell (rev 1384129181)
+4813,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4813,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4813,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Secretary of State for International Trade and President of the Board of Trade (Kemi Badenoch),Truss ministry (rev 1373072544)
+4814,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4815,2021-07-06,2022-07-06,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4815,2022-03-01,2022-11-15,month,inferred,False,wikipedia_biography,medium,Northern Ireland Office,Mark Logan (politician) (rev 1385256275)
+4815,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Department for Work and Pensions,Sunak ministry (rev 1380574861)
+4815,2022-11-15,2024-07-04,day,inferred,True,wikipedia_biography,medium,Department for Work and Pensions,Mark Logan (politician) (rev 1385256275)
+4816,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4816,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4816,2021-09-17,2022-02-09,day,day,False,wikipedia_biography,high,Prime Minister (Boris Johnson),Sarah Dines (rev 1373876512)
+4817,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4818,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4818,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4818,2021-07-05,2022-07-05,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4819,2022-11-29,2023-11-29,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-11-29
+4821,2021-07-06,2022-07-06,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4821,2021-09-01,2022-07-06,month,day,False,wikipedia_biography,high,"Department for Business, Energy and Industrial Strategy",Felicity Buchan (rev 1369558425)
+4825,2020-04-09,2020-09-30,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-04-09
+4825,2020-10-01,2021-10-01,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2020-10-01
+4825,2021-07-06,2022-07-06,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4826,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4826,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4826,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,"Secretary of State for Environment, Food and Rural Affairs (Ranil Jayawardena)",Truss ministry (rev 1373072544)
+4826,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Deputy Prime Minister (Dominic Raab),Sunak ministry (rev 1380574861)
+4830,2022-06-14,2022-09-05,day,unknown,True,wikipedia_biography,high,"Department for Environment, Food and Rural Affairs",Paul Howell (MP) (rev 1383514438)
+4830,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,HM Tresaury,Truss ministry (rev 1373072544)
+4830,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,HM Treasury,Sunak ministry (rev 1380574861)
+4833,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,"Department for Environment, Food and Rural Affairs",Truss ministry (rev 1373072544)
+4833,2022-11-29,2023-11-29,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-11-29
+4834,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4834,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4834,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4835,2020-11-10,2021-11-10,day,unknown,True,wikipedia_biography,high,Ministry of Justice,Chris Clarkson (politician) (rev 1373181786)
+4835,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4835,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4835,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4835,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Leader of the House of Lords and Lord Privy Seal (Nicholas True, Baron True)",Truss ministry (rev 1373072544)
+4835,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Leader of the House of Lords and Lord Privy Seal (The Lord True),Sunak ministry (rev 1380574861)
+4837,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Lord Chancellor and Secretary of State for Justice (Brandon Lewis),Truss ministry (rev 1373072544)
+4837,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Ministry of Justice,Sunak ministry (rev 1380574861)
+4838,2021-01-29,2022-07-06,day,day,False,wikipedia_biography,high,Department for Education,Sara Britcliffe (rev 1364614280)
+4838,2021-07-06,2022-07-06,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4839,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4839,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4839,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4839,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4839,2022-11-29,2023-11-29,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-11-29
+4840,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4840,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4840,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Health and Social Care (Steve Barclay),Sunak ministry (rev 1380574861)
+4844,2022-06-01,2022-09-05,month,unknown,True,wikipedia_biography,high,Home Office ministerial team,Matt Vickers (rev 1382507548)
+4847,2020-02-28,2020-04-08,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4850,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4850,2022-04-28,2022-06-20,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-04-28
+4850,2022-06-21,2022-09-05,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-06-21
+4850,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Secretary of State for the Home Department (Grant Shapps),Truss ministry (rev 1373072544)
+4850,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Chancellor of the Exchequer (Jeremy Hunt),Sunak ministry (rev 1380574861)
+4850,2022-11-01,2023-04-30,month,inferred,False,wikipedia_biography,high,Chancellor of the Exchequer (Jeremy Hunt),Gareth Davies (English politician) (rev 1385043160)
+4851,2020-10-01,2021-10-01,month,unknown,True,wikipedia_biography,high,"Department for Digital, Culture, Media and Sport",Lia Nici (rev 1371436547)
+4851,2022-01-04,2022-04-27,snapshot,rule,True,govuk_snapshot,high,,GOV.UK PPS list 2022-01-04
+4851,2022-02-08,2022-07-08,day,day,False,wikipedia_biography,high,Prime Minister,Lia Nici (rev 1371436547)
+4854,2021-07-06,2022-07-06,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4854,2022-06-13,2022-07-06,day,unknown,True,wikipedia_biography,high,Department for Work and Pensions ministerial team,James Daly (English politician) (rev 1382507058)
+4854,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Minister for the Cabinet Office and Paymaster General (Jeremy Quin),Sunak ministry (rev 1380574861)
+4855,2020-02-01,2021-02-01,month,unknown,True,wikipedia_biography,medium,Secretary of State for Wales (Simon Hart),Sarah Atherton (rev 1383164775)
+4855,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4858,2021-09-01,2022-07-06,month,day,False,wikipedia_biography,high,Housing Secretary (Michael Gove),Danny Kruger (rev 1386348846)
+4858,2021-09-01,2022-07-06,event,event,False,news_event,medium,,https://www.civilsociety.co.uk/news/danny-kruger-to-take-up-role-at-new-levelling-up-ministry.html | https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4859,2020-02-01,2021-08-31,month,month,False,wikipedia_biography,medium,Department of Health and Social Care,Virginia Crosbie (rev 1387529343)
+4859,2020-02-28,2021-02-28,event,rule,True,news_event,medium,,https://www.conservativehome.com/parliament/2020/02/some-of-the-2019-intake-are-given-their-first-government-posts.html
+4859,2021-09-01,2022-07-31,month,month,False,wikipedia_biography,high,Secretary of State for Wales (Wales Office),Virginia Crosbie (rev 1387529343)
+4859,2021-09-22,2022-09-05,event,rule,True,news_event,medium,,https://www.northwestwalesconservatives.org.uk/news/virginia-crosbie-mp-appointed-pps-welsh-office-reshuffle
+4859,2023-09-01,2024-01-31,month,month,False,wikipedia_biography,medium,Secretary of State for Wales (Wales Office),Virginia Crosbie (rev 1387529343)
+4860,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Department for Transport,Sunak ministry (rev 1380574861)
+4861,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Department for Education,Truss ministry (rev 1373072544)
+4861,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Department for Education,Sunak ministry (rev 1380574861)
+4862,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,"Department for Levelling Up, Housing and Communities",Truss ministry (rev 1373072544)
+4862,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Secretary of State for Transport (Mark Harper),Sunak ministry (rev 1380574861)
+4863,2021-07-06,2022-07-06,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4863,2022-06-13,2022-07-06,day,unknown,True,wikipedia_biography,high,Chief Secretary to the Treasury (Simon Clarke),Selaine Saxby (rev 1369067554)
+4866,2022-01-01,2022-07-31,month,inferred,False,wikipedia_biography,medium,Ministry of Defence,Alexander Stafford (rev 1383905165)
+4866,2022-07-08,2022-09-06,day,day,False,wikipedia_biography,high,Prime Minister (Boris Johnson),Alexander Stafford (rev 1383905165)
+4866,2022-10-01,2024-07-31,month,month,False,wikipedia_biography,medium,,Alexander Stafford (rev 1383905165)
+4866,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,"Secretary of State for International Trade, President of the Board of Trade and Minister for Equalities (Kemi Badenoch)",Sunak ministry (rev 1380574861)
+4866,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Department for International Trade,Sunak ministry (rev 1380574861)
+4868,2021-07-05,2022-07-05,event,event,False,news_event,medium,,https://uk.news.yahoo.com/full-list-government-resignations-over-105333677.html
+4868,2021-09-01,2022-07-05,month,day,False,wikipedia_biography,high,Department for Transport,Nicola Richards (rev 1374005976)
+4868,2022-09-01,2022-09-05,month,unknown,True,wikipedia_biography,high,Leader of the House of Commons (Penny Mordaunt),Nicola Richards (rev 1374005976)
+4868,2022-09-01,2024-07-31,month,month,False,wikipedia_ministry,high,Leader of the House of Commons and Lord President of the Council (Penny Mordaunt),Truss ministry (rev 1373072544)
+4868,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Leader of the House of Commons and Lord President of the Council (Penny Mordaunt),Sunak ministry (rev 1380574861)
+4873,2024-07-01,2026-06-30,month,month,False,wikipedia_biography,high,Defence Secretary (John Healey),Rachel Hopkins (rev 1369557922)
+4873,2024-07-19,2026-06-11,month,month,False,wikipedia_ministry,high,Ministry of Defence,Starmer ministry (rev 1386043305)
+4874,2021-09-17,2022-02-03,day,day,False,wikipedia_biography,high,Prime Minister (Boris Johnson),Andrew Griffith (rev 1381243438)
+4916,2022-09-01,2022-09-30,inferred,month,False,wikipedia_biography,medium,,Jill Mortimer (rev 1348251640)
+4923,2024-07-19,2025-09-11,month,month,False,wikipedia_ministry,high,"Department for Culture, Media and Sport",Starmer ministry (rev 1386043305)
+4936,2022-09-01,2022-10-31,inferred,inferred,False,wikipedia_biography,medium,Department for International Trade,Anna Firth (rev 1378156887)
+4936,2022-09-01,2022-10-31,month,month,False,wikipedia_ministry,high,Department for International Trade,Truss ministry (rev 1373072544)
+4936,2022-10-01,2022-10-24,inferred,unknown,True,wikipedia_biography,medium,Attorney General for England and Wales (Victoria Prentis),Anna Firth (rev 1378156887)
+4936,2022-10-01,2024-07-31,month,month,False,wikipedia_ministry,high,Attorney General for England and Wales and Advocate General for Northern Ireland (Victoria Prentis),Sunak ministry (rev 1380574861)
+4981,2024-07-19,2025-02-10,month,month,False,wikipedia_ministry,high,Department of Health and Social Care,Starmer ministry (rev 1386043305)
+5000,2024-07-19,2025-07-19,month,unknown,True,wikipedia_ministry,high,HM Treasury,Starmer ministry (rev 1386043305)
+5029,2024-06-01,2026-06-30,month,month,False,wikipedia_biography,medium,Secretary of State for Education and Minister for Equalities (Bridget Phillipson),Emma Foody (rev 1387080243)
+5029,2024-07-19,2026-06-12,month,month,False,wikipedia_ministry,high,Department for Education,Starmer ministry (rev 1386043305)
+5031,2025-02-21,2025-09-07,month,month,False,wikipedia_ministry,high,"Ministry of Housing, Communities and Local Government",Starmer ministry (rev 1386043305)
+5033,2025-02-01,2025-09-07,month,month,False,wikipedia_ministry,high,Cabinet Office,Starmer ministry (rev 1386043305)
+5039,2024-07-01,2024-07-03,inferred,unknown,True,wikipedia_biography,medium,"Secretary of State for Environment, Food and Rural Affairs (Steve Reed)",Kanishka Narayan (rev 1381760315)
+5039,2024-07-19,2025-09-07,month,month,False,wikipedia_ministry,high,"Department for Environment, Food and Rural Affairs",Starmer ministry (rev 1386043305)
+5041,2024-07-01,2024-07-03,inferred,unknown,True,wikipedia_biography,medium,Leader of the House of Lords (Baroness Smith of Basildon),Shaun Davies (politician) (rev 1379872602)
+5041,2024-07-19,2024-09-06,month,month,False,wikipedia_ministry,high,Leader of the House of Lords,Starmer ministry (rev 1386043305)
+5051,2024-12-05,2025-12-05,month,unknown,True,wikipedia_ministry,high,Law Officers,Starmer ministry (rev 1386043305)
+5060,2024-11-01,2025-11-01,month,unknown,True,wikipedia_biography,high,"Department for Environment, Food and Rural Affairs",Josh Simons (rev 1375781281)
+5060,2024-11-14,2024-12-31,month,month,False,wikipedia_ministry,high,"Department for Environment, Food and Rural Affairs",Starmer ministry (rev 1386043305)
+5060,2024-12-01,2025-09-07,month,month,False,wikipedia_ministry,high,Ministry of Justice,Starmer ministry (rev 1386043305)
+5069,2024-07-01,2025-01-31,month,month,False,wikipedia_biography,high,Cabinet Office,Torsten Bell (rev 1387219503)
+5069,2024-07-19,2025-01-14,month,month,False,wikipedia_ministry,high,Cabinet Office,Starmer ministry (rev 1386043305)
+5075,2025-02-21,2025-09-07,month,month,False,wikipedia_ministry,high,Department of Health and Social Care,Starmer ministry (rev 1386043305)
+5080,2024-07-01,2026-07-31,month,month,False,wikipedia_biography,high,Secretary of State for Education and Minister for Women and Equalities (Bridget Phillipson),Alan Strickland (rev 1383515087)
+5080,2024-07-19,2025-07-19,month,unknown,True,wikipedia_ministry,high,Department for Education,Starmer ministry (rev 1386043305)
+5081,2025-02-01,2026-05-11,month,day,False,wikipedia_biography,high,Department of Health and Social Care (Secretary of State Wes Streeting),Joe Morris (politician) (rev 1377525436)
+5081,2025-02-21,2026-05-11,month,month,False,wikipedia_ministry,high,Department of Health and Social Care,Starmer ministry (rev 1386043305)
+5088,2024-07-01,2025-09-30,month,month,False,wikipedia_biography,high,Leader of the House of Commons,Sarah Coombes (rev 1377240542)
+5088,2024-07-19,2025-09-11,month,month,False,wikipedia_ministry,high,Leader of the House of Commons,Starmer ministry (rev 1386043305)
+5094,2024-11-01,2025-11-01,month,unknown,True,wikipedia_biography,high,Department for Transport,Julie Minns (rev 1387771427)
+5094,2024-11-14,2025-11-14,month,unknown,True,wikipedia_ministry,high,Department for Transport,Starmer ministry (rev 1386043305)
+5113,2024-11-14,2025-09-07,month,month,False,wikipedia_ministry,high,Department for Business and Trade,Starmer ministry (rev 1386043305)
+5116,2024-07-19,2025-09-11,month,month,False,wikipedia_ministry,high,Department for Energy Security and Net Zero,Starmer ministry (rev 1386043305)
+5131,2025-02-21,2025-09-11,month,month,False,wikipedia_ministry,high,Leader of the House of Lords,Starmer ministry (rev 1386043305)
+5132,2024-07-01,2024-07-03,inferred,unknown,True,wikipedia_biography,medium,Department for Transport,Liam Conlon (rev 1377823019)
+5132,2024-07-19,2025-07-19,month,unknown,True,wikipedia_ministry,high,Department for Transport,Starmer ministry (rev 1386043305)
+5136,2024-07-01,2024-07-03,inferred,unknown,True,wikipedia_biography,medium,Chancellor of the Exchequer (Rachel Reeves),Imogen Walker (rev 1378421533)
+5136,2024-07-19,2025-09-07,month,month,False,wikipedia_ministry,high,HM Treasury,Starmer ministry (rev 1386043305)
+5162,2024-11-01,2025-11-01,month,unknown,True,wikipedia_biography,high,DCMS and DSIT,Matthew Patrick (British politician) (rev 1378993304)
+5162,2024-11-14,2025-09-07,month,month,False,wikipedia_ministry,high,"Department for Culture, Media and Sport",Starmer ministry (rev 1386043305)
+5162,2024-11-14,2025-09-07,month,month,False,wikipedia_ministry,high,"Department for Science, Innovation and Technology",Starmer ministry (rev 1386043305)
+5175,2025-02-21,2026-02-21,month,unknown,True,wikipedia_ministry,high,Law Officers,Starmer ministry (rev 1386043305)
+5178,2024-07-19,2025-09-11,month,month,False,wikipedia_ministry,high,Ministry of Justice,Starmer ministry (rev 1386043305)
+5178,2024-12-01,2025-12-01,month,unknown,True,wikipedia_biography,medium,Ministry of Justice,Sally Jameson (rev 1385718428)
+5181,2024-07-19,2025-07-19,month,unknown,True,wikipedia_ministry,high,Wales Office,Starmer ministry (rev 1386043305)
+5185,2024-07-19,2025-09-11,month,month,False,wikipedia_ministry,high,"Foreign, Commonwealth and Development Office",Starmer ministry (rev 1386043305)
+5189,2024-11-01,2025-11-01,month,unknown,True,wikipedia_biography,high,Secretary of State for Work and Pensions (Liz Kendall),Gordon McKee (politician) (rev 1384020009)
+5189,2024-11-14,2026-05-11,month,month,False,wikipedia_ministry,high,Department for Work and Pensions,Starmer ministry (rev 1386043305)
+5193,2024-07-19,2025-07-19,month,unknown,True,wikipedia_ministry,high,"Department for Science, Innovation and Technology",Starmer ministry (rev 1386043305)
+5202,2024-07-19,2025-07-19,month,unknown,True,wikipedia_ministry,high,"Foreign, Commonwealth and Development Office",Starmer ministry (rev 1386043305)
+5213,2024-07-01,2024-07-03,inferred,unknown,True,wikipedia_biography,medium,Health Secretary (Wes Streeting),Zubir Ahmed (rev 1384237596)
+5213,2024-07-19,2025-09-06,month,month,False,wikipedia_ministry,high,Department of Health and Social Care,Starmer ministry (rev 1386043305)
+5236,2024-07-01,2024-07-03,inferred,unknown,True,wikipedia_biography,medium,Home Office,Jade Botterill (rev 1385707141)
+5236,2024-07-19,2025-09-07,month,month,False,wikipedia_ministry,high,Home Office,Starmer ministry (rev 1386043305)
+5240,2024-07-19,2025-09-11,month,month,False,wikipedia_ministry,high,Scotland Office,Starmer ministry (rev 1386043305)
+5258,2024-07-19,2025-09-06,month,month,False,wikipedia_ministry,high,Home Office,Starmer ministry (rev 1386043305)
+5260,2024-07-19,2025-09-07,month,month,False,wikipedia_ministry,high,Department for Energy Security and Net Zero,Starmer ministry (rev 1386043305)
+5271,2024-07-19,2025-09-07,month,month,False,wikipedia_ministry,high,Cabinet Office,Starmer ministry (rev 1386043305)
+5276,2024-07-17,2025-09-06,day,day,False,wikipedia_biography,high,Prime Minister (Keir Starmer),Chris Ward (British politician) (rev 1373039005)
+5276,2024-07-19,2025-09-06,month,month,False,wikipedia_ministry,high,Prime Minister,Starmer ministry (rev 1386043305)
+5289,2024-07-19,2025-09-11,day,day,False,wikipedia_biography,high,Deputy Prime Minister (Angela Rayner),Harpreet Uppal (rev 1383719606)
+5289,2024-07-19,2025-09-05,month,month,False,wikipedia_ministry,high,Deputy Prime Minister,Starmer ministry (rev 1386043305)
+5289,2024-07-19,2025-07-19,month,unknown,True,wikipedia_ministry,high,"Ministry of Housing, Communities and Local Government",Starmer ministry (rev 1386043305)
+5306,2024-12-01,2025-02-28,month,month,False,wikipedia_ministry,high,"Department for Environment, Food and Rural Affairs",Starmer ministry (rev 1386043305)
+5306,2025-02-21,2025-09-11,month,month,False,wikipedia_ministry,high,HM Treasury,Starmer ministry (rev 1386043305)
+5333,2024-11-01,2025-04-01,month,unknown,True,wikipedia_biography,high,Ministry of Justice,Lucy Rigby (rev 1379108624)
+5333,2024-11-14,2024-12-02,month,month,False,wikipedia_ministry,high,Ministry of Justice,Starmer ministry (rev 1386043305)
+5337,2024-07-19,2025-09-07,month,month,False,wikipedia_ministry,high,Department for Work and Pensions,Starmer ministry (rev 1386043305)
+5341,2025-02-01,2025-09-30,month,inferred,False,wikipedia_biography,medium,"Secretary of State for Environment, Food and Rural Affairs (Steve Reed)",Laura Kyrke-Smith (rev 1377822612)
+5341,2025-02-21,2025-09-11,month,month,False,wikipedia_ministry,high,"Department for Environment, Food and Rural Affairs",Starmer ministry (rev 1386043305)
+55,2010-05-12,2012-09-04,day,day,False,wikipedia_biography,high,Prime Minister (David Cameron),Desmond Swayne (rev 1374039628)

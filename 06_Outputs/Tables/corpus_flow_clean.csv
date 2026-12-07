@@ -1,0 +1,12 @@
+step,chamber,westminster_hall,committee_evidence,total
+ingest_records,990900,160383,141117,1292400
+dropped_no_speaker,38395,3403,0,41798
+dropped_online_forum,0,0,127,127
+dropped_witness,0,0,71397,71397
+dropped_evidence_unattributed,0,0,251,251
+dropped_presiding_officer,52972,10562,0,63534
+dropped_no_person_id,4436,472,494,5402
+dropped_under_min_words,171398,21678,41412,234488
+entries,723699,124268,27436,875403
+words_raw,138215004,50676307,2389685,191280996
+words_clean,135435863,49306625,2388988,187131476

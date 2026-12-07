@@ -1,0 +1,298 @@
+# Single source of truth for all locked parameters (mirrors the preregistration).
+# Any change after preregistration needs a dated entry in 03_Design/Decision_log/decision_log.md.
+seed: 20260101
+
+corpus:
+  start: "2010-05-18"
+  end: "2025-06-24"
+  min_words: 40
+  topics: [china, russia, germany, net_zero]
+  eras:
+    - {name: coalition,   start: "2010-05-11", end: "2015-05-07"}
+    - {name: cons_eu,     start: "2015-05-08", end: "2019-12-12"}
+    - {name: cons_post,   start: "2019-12-13", end: "2024-07-03"}
+    - {name: labour,      start: "2024-07-05", end: "2025-06-24"}
+
+# Stage 10_ingest (scraper). Added 2026-11-26; see decision log entry of that date.
+# Shard k covers calendar year corpus.start.year + k (k = 0..15 for 2010..2025), clipped to corpus dates.
+ingest:
+  parlparse:
+    base_url: "https://www.theyworkforyou.com/pwdata/scrapedxml"
+    # arena -> (directory on the server, filename prefix). Westminster Hall files are "westminsterYYYY-MM-DD?.xml".
+    arenas:
+      chamber:          {dir: debates,     prefix: debates}
+      westminster_hall: {dir: westminhall, prefix: westminster}
+    people_url: "https://raw.githubusercontent.com/mysociety/parlparse/master/members/people.json"
+    # Members API ids for corpus speakers that people.json lacks (checked against the Members API).
+    datadotparl_supplement: "04_Data/Codebook/datadotparl_supplement.csv"
+  committees:
+    api_url: "https://committees-api.parliament.uk/api"
+    # Oral evidence scope: FAC + Defence and their sub-committees (Committees API ids).
+    # API coverage begins 15 Oct 2013; earlier evidence is out of scope (decision log 2026-11-26).
+    committee_ids:
+      78:  "Foreign Affairs Committee"
+      24:  "Defence Committee"
+      353: "Foreign Affairs Sub-Committee"
+      686: "Foreign Affairs Sub-Committee on the Overseas Territories"
+      343: "Defence Sub-Committee"
+    page_size: 100
+  wayback:
+    # Evidence before the API's coverage, from Internet Archive snapshots of publications.parliament.uk
+    # (decision log 2026-11-26). Fetched from web.archive.org only, never from parliament.uk.
+    cdx_url: "https://web.archive.org/cdx/search/cdx"
+    snapshot_url: "https://web.archive.org/web/{ts}id_/{url}"
+    host: "publications.parliament.uk"
+    sessions: [cm201011, cm201012, cm201213, cm201314]   # parliamentary-session folders to index
+    committees:                                         # folder name -> Committees API ids
+      cmfaff:   [78]
+      cmdfence: [24, 343]
+    delay_s: 1.5          # gap between web.archive.org requests (stricter than http.delay_s)
+    # A version is complete if it contains at least this share of the questions it declares
+    # ("Questions 89 - 127"). Catches captures missing pages or blocks (seen: Q102-114 absent).
+    completeness_min: 0.95
+    # Corrected and uncorrected versions are compared only if both are complete, start at the same
+    # question and end within this many questions of each other (correction can renumber by 1-2).
+    compare_q_end_tolerance: 2
+  http:
+    user_agent: "hansard-sec/0.1 (academic research; non-commercial; polite crawler)"
+    delay_s: 1.0          # minimum gap between requests to the same run
+    timeout_s: 60
+    retries: 5            # on 429 / 5xx, exponential backoff
+    backoff_s: 2.0
+  sample:                 # --sample: tiny slice for local smoke tests (DISS_PROFILE=local)
+    dates: ["2010-05-18", "2014-10-14", "2018-01-10"]
+    oral_evidence_ids: [3472, 9401, 644]   # FAC 2013 (HTML), joint S&T/Defence 2019 (HTML), FAC 2020 (PDF only)
+    wayback_hc:                             # Internet Archive candidates limited to these HC numbers
+      cmfaff:   ["438", "514", "114"]       # 2010 dated + c + uc; 2010 3-page; 2012 report PDF + uc
+      cmdfence: ["110"]                     # 2012 uncorrected only
+
+# Stage 20_clean. Added 2026-11-27; see decision log entry of that date. The word threshold is
+# corpus.min_words, applied AFTER the text rules (Methodology: "of that processed corpus").
+clean:
+  # Committee evidence: speaker roles kept (MPs questioning). Witness, ambiguous and unknown
+  # turns are dropped; so is the online written forum (session 644).
+  evidence_keep_roles: [chair, member, member_also_present, mp_not_listed]
+  drop_online_forum: true
+  # Honorific references ("the hon. Member for X (Name)", "my right hon. Friend") become a
+  # neutral placeholder; "my right hon. Friend the Foreign Secretary" keeps only the office.
+  reference_placeholder: {singular: "Member", plural: "Members"}
+  # Presented public petitions (records under a "Petition(s)" heading): the petition text is cut and
+  # only the presenting MP's own words are kept (decision log 2026-11-27, petitions entry).
+  drop_petition_text: true
+  audit_examples: 50          # examples kept per audit list in clean_<year>.json
+  # Dated Speaker / Deputy Speaker spells (repo-relative). Newer ParlParse files name presiding
+  # officers without a speakeroffice attribute, so office labels alone miss them.
+  presiding_roster: "04_Data/Codebook/presiding_officers.csv"
+
+windowing:
+  sentences: 3
+  stride: 1
+  weight: "reciprocal_entry_windows"   # each window weighted 1/K of its parent entry
+  # Sentence segmentation (added 2026-11-27; decision log of that date). pysbd 0.3.4, English rules,
+  # per paragraph, plus Hansard abbreviations; unterminated pieces are joined to the next piece.
+  segmenter:
+    tool: "pysbd==0.3.4"
+    prepositive_abbreviations: [hon, rt]                 # "The hon. Gentleman", "the rt. hon."
+    number_abbreviations: [cm, cmnd, vol, col, cols, hc, para, paras, sch, c, cc]   # "Cm. 9876", "c. 123"
+    merge_unterminated: true
+    audit_sentence_words: 150          # sentences this long are listed for audit (segmentation failures)
+    audit_examples: 50
+
+# Stage 30_embed. Settled 2026-11-27 (decision log of that date); values from the model card at
+# the pinned revision unless the decision log says otherwise.
+embedding:
+  model: "Qwen3-Embedding-8B"
+  hf_repo: "Qwen/Qwen3-Embedding-8B"
+  model_revision: "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af"   # 7 Jul 2025; includes the EOS-token fix of 6 Jun 2025
+  # SHA-256 of the weight files at that revision (Hugging Face LFS ids); checked after download and at load.
+  weights_sha256:
+    model-00001-of-00004.safetensors: "99b343597fe840706146144699a8b9188dd3387e43eb61faf0231b70b249d451"
+    model-00002-of-00004.safetensors: "dff635b0f6dbbaad2a2d633ef037ec0a39bc165cc1806c712fbd6fcbcb4526c0"
+    model-00003-of-00004.safetensors: "30b1d4c53d84eb018f642cad7b373f0aabf79699872d8702c1f38577c0a59a2f"
+    model-00004-of-00004.safetensors: "36cbc9c60375693629f25743c1e77ebb1724af58e671b2376463193c7fd21ef6"
+  dim: 4096
+  dtype: "bfloat16"                    # model weights and computation
+  attn_implementation: "sdpa"
+  max_length: 8192                     # tokens, incl. the EOS the tokenizer appends; longer windows are truncated and listed
+  pooling: "last_token"                # hidden state of the final (EOS) token, left padding
+  padding_side: "left"
+  l2_normalise: true
+  storage_dtype: "float16"             # ~54 GB for all windows
+  norm_tol_float32: 1.0e-5             # |norm - 1| after normalisation, before the cast
+  norm_tol_stored: 2.0e-3              # |norm - 1| of the stored float16 vector
+  # Instructions (model card: queries take "Instruct: {task}\nQuery:{text}", documents none).
+  # Windows and axis anchors are documents (no instruction); retrieval phrases are queries.
+  instruction_template: "Instruct: {task}\nQuery:{text}"
+  retrieval_task: "Given a topic, retrieve passages from UK House of Commons debates and select committee evidence that discuss it"
+  chunk_size: 20000                    # windows per output chunk (resume unit); fixed once the run starts
+  batch_size: 64                       # TODO tune on SCRTP GPU (test job): max windows per batch
+  max_batch_tokens: 32768              # TODO tune on SCRTP GPU (test job): padded tokens per batch
+
+retrieval:
+  tau_star: null                       # TODO per-topic, from calibration (F1-optimal)
+  tau_bootstrap_B: 1000
+
+axes:
+  anchors_per_pole_target: 20         # full-sentence, topic-neutral anchors (decision log 2026-11-27)
+  anchors_per_pole_min: 15
+  max_abs_cos_AB: 0.2                 # |cos(w_A, w_B)| checked on anchors alone; revise/remove anchors above it
+  pole_resample_B: 1000
+  axes: [A_favourability, B_securitisation]
+
+validation:
+  unit: window                       # coders see the full speech as context (decision log 2026-11-27)
+  sampling: similarity_bands_x_keyword   # decision log 2026-11-28 (was similarity_bands, bands TBD)
+  n_china: 400                       # was 300 (decision log 2026-11-27)
+  n_control_each: 50
+  # Strata: bands by rank of a window's maximum similarity to the topic's reference phrases, within
+  # topic (cumulative upper share of all windows), each split by whether the window has a topic keyword.
+  # Cut-offs are computed after embedding and recorded before coding. Allocations sum to n_china / n_control_each.
+  strata:
+    china:
+      band_upper_shares: [0.0025, 0.01, 0.03, 0.10, 1.0]
+      n_keyword:         [50, 60, 60, 50, 80]
+      n_no_keyword:      [20, 20, 15, 15, 30]
+    controls:
+      band_upper_shares: [0.01, 0.10, 1.0]
+      n_keyword:         [15, 10, 10]
+      n_no_keyword:      [5, 5, 5]
+  shortfall: next_band_up            # a stratum smaller than its allocation is taken whole; the rest moves up a band
+  split_within_strata: true          # development / held-out halves drawn within each stratum
+  china_top_up: {relevant_min: 250, n: 100, bands: 3}   # if fewer agreed relevant, draw 100 more from keyword strata of bands 1-3
+  # Stratification only, not the retrieval rule. Case-sensitive whole words, as feasibility.china_keywords
+  # (which is the China list).
+  topic_keywords:                    # TODO: written by the author before sampling
+    russia: null
+    germany: null
+    net_zero: null
+  double_coding: all                 # both coders code every item; was n_double_coded: 60
+  heldout_fraction: 0.5
+  krippendorff_alpha_min: 0.80        # corrected from 0.75 on 2026-11-27 to match the pre-analysis plan (decision log)
+  icc_min: 0.80
+  m1_rho_min: 0.65
+  m2_bootstrap_B: 2000
+  m3_delta: 0.15
+  m4_bound_sd: 0.10
+  power_min: 0.80
+  alpha: 0.05
+
+leadscore:
+  period: quarter                      # calendar quarters with sittings (decision log 2026-11-27)
+  eta: 1                               # in periods (quarters)
+  eta_sensitivity: [2]
+  monthly_robustness: true             # monthly version, in months with large enough reference pools
+  min_group_size: 5
+  min_group_size_sensitivity: [3, 10]
+  splits_R: 50
+  min_entries_per_mp_period: 3         # check only; was min_entries_per_mp_month
+  clustering: [mp, quarter]
+  # Role terms (BH decisions): restricted wild cluster bootstrap p-values, conventional p-values
+  # reported alongside (decision log 2026-11-28). With few role holders (select committee ~22 MPs)
+  # the two-way clustered SE over-rejects (Appendix G.3). hansard_sec.leadscore.inference.
+  wild_bootstrap:
+    B: 999
+    weights: webb          # six-point weights (or rademacher)
+    cluster: mp            # MPs share a bootstrap weight; each draw's t uses the two-way clustered SE
+    impose_null: true      # restricted (WCR): data rebuilt from the model without the tested term
+  driscoll_kraay_bandwidth_min: 1      # >= eta
+  random_slope_reml: true
+  # H3 covariates. Added 2026-11-27; see decision log entry of that date.
+  covariates:
+    three_way_marginal_pp: 20      # flag if (winner's share - third-placed share) <= 20 percentage points
+
+# Stage 22_roles: dated roles joined to every entry (decision log 2026-11-27).
+roles:
+  members_api:
+    member: "https://members-api.parliament.uk/api/Members/{id}"
+    biography: "https://members-api.parliament.uk/api/Members/{id}/Biography"
+  # Official Opposition by date; a Member's opposition post counts only while their party (on that
+  # date) is the Official Opposition party. Party names as in the Members API.
+  official_opposition:
+    - {parties: ["Labour", "Labour (Co-op)"], start: "2010-05-11", end: "2024-07-04"}
+    - {parties: ["Conservative"], start: "2024-07-05", end: null}
+  select_committees: ["Foreign Affairs Committee", "Foreign Affairs Sub-Committee",
+                      "Foreign Affairs Sub-Committee on the Overseas Territories",
+                      "Defence Committee", "Defence Sub-Committee"]
+  isc: "Intelligence and Security Committee of Parliament"
+  # Government posts whose name matches any of these are whips (for the "ministers only" check).
+  whip_patterns: ["Whip", "Lord Commissioner", "Comptroller of HM Household", "Treasurer of HM Household",
+                  "Vice-Chamberlain", "Parliamentary Secretary to the Treasury"]
+  # PPSs (robustness only): no dated source exists; GOV.UK snapshots in the codebook below.
+  pps_sources: "04_Data/Codebook/pps_sources.csv"
+  pps_spells: "04_Data/Codebook/pps_spells.csv"   # built on the Mac (stage 22b) from snapshots, Wikipedia and dated events
+  # A PPS listed in a snapshot is coded PPS from that date until the earliest of: the next snapshot,
+  # the next change of Prime Minister, the next general election, or pps_max_months later.
+  pps_max_months: 12
+  # Dated PPS events (news, Hansard, official pages) collected by research agents; only rows whose quote
+  # is found again in the source page are coded (stage 22b; hansard_sec.roles.pps_events).
+  pps_events: "04_Data/Derived/pps/events.jsonl"
+  # A published list naming at least this many matched PPSs is treated as complete: a Member it omits
+  # loses any spell whose end came only from the cap rule (as for the GOV.UK snapshots).
+  pps_full_list_min: 25
+  # Seat results for the marginality controls (stage 22c, Mac). Commons Library election results
+  # database, SQLite release pinned to one commit of github.com/ukparliament/psephology-datasette.
+  elections:
+    url: "https://raw.githubusercontent.com/ukparliament/psephology-datasette/{commit}/psephology.db"
+    commit: "752b2607e10cc226664ab256bb023774cba54675"
+    sha256: "93f784bbe072f8c1a771a353eaa39d0e691945a74af5f74e60db3a491277161f"
+    seat_results: "04_Data/Derived/roles/seat_results.csv"
+  prime_minister_changes: ["2016-07-13", "2019-07-24", "2022-09-06", "2022-10-25", "2024-07-05"]
+  general_elections: ["2015-05-07", "2017-06-08", "2019-12-12", "2024-07-04"]
+
+# Feasibility counts (stage 27). Keyword proxy for China speech, used only to count who speaks about
+# China and when, before pre-registration; NOT the retrieval rule. Case-sensitive whole words.
+# Added 2026-11-27; see decision log entry of that date.
+feasibility:
+  china_keywords: ["China", "Chinese", "Beijing", "PRC", "People's Republic of China", "Hong Kong",
+                   "Hongkonger", "Hongkongers", "Taiwan", "Taiwanese", "Xinjiang", "Uyghur", "Uyghurs",
+                   "Uighur", "Uighurs", "Tibet", "Tibetan", "Huawei", "Xi Jinping", "CCP", "Shanghai",
+                   "Macau", "TikTok"]
+
+rq1:                                   # topic comparison (decision log 2026-11-27)
+  period: quarter
+  bootstrap_B: 1000                    # MPs resampled within quarter
+  trend_se: newey_west                 # bandwidth floor(4(Q/100)^(2/9))
+  holm_alpha: 0.05                     # within each axis
+
+timeseries:
+  nu_min: 30
+  min_entries_per_group_month: 3       # else the group-month is missing (decision log 2026-11-27)
+  max_missing_share: 0.10              # if any group exceeds it, all series use two-sitting-month periods
+  interp_max_gap: 2                    # periods; linear interpolation in the main analysis (decision log 2026-11-27)
+  pairwise_robustness: true            # two-group VARs (gov with each other group)
+  pairwise_interpolate: true           # ... with gaps of up to interp_max_gap periods interpolated, as in the
+                                       #     main analysis (was observed periods only; decision log 2026-11-28)
+  adf: {criterion: AIC, trend: ct}
+  kpss: {kernel: bartlett}
+  i0_rule: {adf_p_lt: 0.05, kpss_p_gt: 0.05}
+  bai_perron: {t_min_frac: 0.15, m_max: 4, selection: sequential}
+  # Pre-registered events (Appendix A), written by the author; compared with break dates descriptively.
+  # A break coincides with an event if the event date lies in the break date's 95% confidence interval.
+  events: "config/events.csv"
+  event_match: break_ci95                 # decision log 2026-11-28
+  event_origins: [uk_executive, chinese_state, parliament, global_shock]
+  var:
+    lag_criterion: HQ
+    p_max: 12                # maximum lag in sitting months; also capped by nu_min (decision log 2026-11-27)
+    lag_robustness: [AIC, BIC]
+    controls: [linear_trend, election_month_dummies, post_recess_dummy]
+  granger:
+    wald_chi2: true
+    hc3_f: true
+    wild_bootstrap_B: 2000
+  holm_alpha: 0.05
+  fdr_alpha: 0.05
+
+# Planned robustness checks for committee evidence (decision log 2026-11-27, written before any
+# embedding, retrieval or outcome series existed). The primary analysis keeps corpus.min_words.
+robustness:
+  # Agenda control: group series rebuilt without government-moved debates (decision log 2026-11-28).
+  agenda_control:
+    debate_unit: [date, arena, major_heading, minor_heading]   # a run of consecutive entries
+    government_moved: opener_holds_government_post  # first speaker other than the Chair; roles by date, main coding
+    oral_questions: keep           # the government sets only the departmental rota; Members choose the questions
+    arenas: [chamber, westminster_hall]   # committee evidence is not affected
+    validation_n: 100              # random debates (seed), coded by the author against the official report
+  evidence:
+    question_runs: true      # R-EV1: an MP's consecutive questioning turns in a session joined into one entry
+    min_words_low: 20        # R-EV2: evidence turns kept from 20 words (other arenas stay at corpus.min_words)

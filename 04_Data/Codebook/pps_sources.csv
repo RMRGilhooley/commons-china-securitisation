@@ -1,0 +1,15 @@
+snapshot_date,format,source_url,note
+2010-11-17,govuk_html,https://www.gov.uk/api/content/government/news/government-publishes-list-of-parliamentary-private-secretaries-pps,list printed as a table in the press release
+2017-08-01,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-july-2017,PPS List July 2017
+2018-01-22,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-january-2018,PPS List January 2018
+2018-06-28,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-june-2018--2,PPS List June 2018
+2018-09-18,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-september-2018,PPS List September 2018
+2019-06-21,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-june-2019,Parliamentary Private Secretaries June 2019
+2020-04-09,pdf,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/878840/PPS-080420.pdf,list dated 8 April 2020; replaced on GOV.UK by the October 2020 list; found via the UK Government Web Archive capture of 1 June 2020
+2020-10-01,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-april-2020,October 2020 list (page slug says april-2020)
+2022-01-04,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-december-2021,December 2021 list
+2022-04-28,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-april-2022,April 2022 list
+2022-06-21,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-june-2022,June 2022 list
+2022-11-29,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-november-2022,November 2022 list
+2024-09-03,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-september-2024,list dated 20 August 2024
+2025-04-02,pdf,GOVUK_ATTACHMENT:government/publications/list-of-parliamentary-private-secretaries-pps-march-2025,March 2025 list

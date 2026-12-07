@@ -1,0 +1,26 @@
+name: hansard-sec
+channels: [conda-forge, pytorch, nvidia]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - pyarrow
+  - scipy
+  - statsmodels
+  - scikit-learn
+  - pyyaml
+  - lxml
+  - requests
+  - pdfplumber
+  - tqdm
+  - pytest
+  - pip
+  - pip:
+      - pysbd==0.3.4
+      - -e ../..   # installs hansard-sec from 05_SRC (pyproject.toml)
+# Stage 30_embed (SCRTP GPU jobs) installs these into the venv with pip, not from this file:
+#   python -m pip install --no-cache-dir torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+#   python -m pip install --no-cache-dir transformers==4.51.3
+# The SCRTP module's own torch (2.0.1, CUDA 11.7, built against NumPy 1.x) is not used: the venv does not
+# see it (include-system-site-packages = false) and it would not work with NumPy 2. transformers 4.51 is
+# the minimum the Qwen3-Embedding model card gives; it brings huggingface_hub, tokenizers and safetensors.

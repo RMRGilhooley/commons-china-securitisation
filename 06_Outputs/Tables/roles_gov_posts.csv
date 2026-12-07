@@ -1,0 +1,440 @@
+name,whip,members
+Assistant Whip (HM Treasury),True,102
+Lord Commissioner (HM Treasury) (Whip),True,72
+Assistant Whip,True,65
+"Government Whip, Lord Commissioner of HM Treasury",True,29
+"Vice Chamberlain (HM Household) (Whip, House of Commons)",True,21
+"Treasurer of HM Household (Deputy Chief Whip, House of Commons)",True,13
+"Comptroller (HM Household) (Whip, House of Commons)",True,10
+Parliamentary Secretary to the Treasury and Chief Whip,True,10
+Parliamentary Secretary to the Treasury (Chief Whip),True,6
+"Comptroller (HM Household) (Deputy Chief Whip, House of Commons)",True,5
+Lord in Waiting (HM Household) (Whip),True,5
+Vice-Chamberlain (HM Household),True,3
+Baroness in Waiting (HM Household) (Whip),True,2
+Deputy Chief Whip and Treasurer,True,2
+Lord Commissioner (HM Treasury) (Whip) (Jointly as unpaid Parliamentary Under Secretary of State at the Wales Office),True,2
+Assistant Whip (Law Officers),True,1
+"Captain of the King's Bodyguard of the Yeomen of the Guard (HM Household) (Deputy Chief Whip, House of Lords)",True,1
+Deputy Chief Whip and Treasurer of HM Household,True,1
+Government Whip,True,1
+Parliamentary Under Secretary of State (Ministry of Justice) (and Assistant Government Whip),True,1
+Parliamentary Under-Secretary (Wales Office) (Jointly as a paid Lord Commissioner of HM Treasury (Whip) - House of Commons),True,1
+Parliamentary Secretary (Cabinet Office),False,29
+Parliamentary Under-Secretary (Department for Transport),False,28
+Parliamentary Under-Secretary (Home Office),False,28
+Parliamentary Under-Secretary (Department for Work and Pensions),False,25
+Parliamentary Under-Secretary (Ministry of Justice),False,24
+Minister of State (Department for Work and Pensions),False,23
+Chief Secretary to the Treasury,False,22
+Minister of State (Home Office),False,21
+Parliamentary Under-Secretary (Department for Education),False,21
+Economic Secretary (HM Treasury),False,20
+Parliamentary Under-Secretary (Department of Health and Social Care),False,19
+"Parliamentary Under-Secretary (Department for Environment, Food and Rural Affairs)",False,18
+Parliamentary Under-Secretary (Department of Health),False,18
+Financial Secretary (HM Treasury),False,17
+Minister of State (Department of Health and Social Care),False,17
+Minister of State (Ministry of Justice),False,17
+Parliamentary Under-Secretary (Northern Ireland Office),False,17
+Secretary of State for Work and Pensions,False,17
+Minister of State (Ministry of Defence),False,16
+Minister without Portfolio (Cabinet Office),False,16
+Parliamentary Under-Secretary (Ministry of Defence),False,16
+Parliamentary Under-Secretary (Wales Office),False,16
+"Secretary of State for Environment, Food and Rural Affairs",False,16
+Exchequer Secretary (HM Treasury),False,15
+Minister of State (Department for Transport),False,15
+"Parliamentary Under-Secretary (Department for Business, Energy and Industrial Strategy)",False,15
+Lord Chancellor and Secretary of State for Justice,False,14
+Minister of State (Education),False,14
+Minister of State (Northern Ireland Office),False,14
+Parliamentary Under-Secretary (Foreign and Commonwealth Office),False,14
+"Parliamentary Under-Secretary (Foreign, Commonwealth and Development Office)",False,14
+"Parliamentary Under-Secretary (Housing, Communities and Local Government)",False,14
+"Parliamentary Under-Secretary of State (Department for Digital, Culture, Media and Sport)",False,14
+Secretary of State for Wales,False,14
+Home Secretary,False,13
+"Minister of State (Department for Environment, Food and Rural Affairs)",False,13
+Secretary of State for Northern Ireland,False,13
+Secretary of State for Transport,False,13
+Solicitor General (Attorney General's Office),False,13
+Chancellor of the Exchequer,False,12
+"Minister of State (Foreign, Commonwealth and Development Office)",False,12
+Secretary of State for Defence,False,12
+Secretary of State for Education,False,12
+Parliamentary Under-Secretary (Scotland Office),False,11
+Chancellor of the Duchy of Lancaster,False,10
+Foreign Secretary,False,10
+"Minister of State (Housing, Communities and Local Government)",False,10
+Parliamentary Under-Secretary (Department for Communities and Local Government),False,10
+Parliamentary Under-Secretary of State (Department for Energy Security and Net Zero),False,10
+"Secretary of State for Culture, Media and Sport",False,10
+Lord President of the Council and Leader of the House of Commons,False,9
+Minister for Women and Equalities,False,9
+"Parliamentary Under Secretary of State (Department for Levelling Up, Housing and Communities)",False,9
+Parliamentary Under-Secretary (Department of Social Security),False,9
+Secretary of State for Health and Social Care,False,9
+Secretary of State for International Development,False,9
+Secretary of State for Scotland,False,9
+"Minister of State (Department for Levelling Up, Housing and Communities)",False,8
+Parliamentary Under-Secretary (Department for International Trade),False,8
+Parliamentary Under-Secretary (Department of Environment),False,8
+"Secretary of State for Digital, Culture, Media and Sport",False,8
+Attorney General,False,7
+Minister of State (Cabinet Office),False,7
+"Minister of State (Department for Business, Energy and Industrial Strategy)",False,7
+Minister of State (Department for Energy Security and Net Zero),False,7
+Minister of State (Department for International Development),False,7
+Minister of State (Foreign and Commonwealth Office),False,7
+Minister of State (Foreign and Commonwealth Office) (Joint with the Department for International Development),False,7
+"Parliamentary Under-Secretary (Department for Culture, Media and Sport)",False,7
+Parliamentary Under-Secretary (Department for Exiting the European Union),False,7
+Parliamentary Under-Secretary (Department for International Development),False,7
+Paymaster General and Minister for the Cabinet Office,False,7
+Secretary of State for Health,False,7
+Minister of State (Department for Business and Trade),False,6
+"Minister of State (Department for Digital, Culture, Media and Sport)",False,6
+"Minister of State (Department for Science, Innovation and Technology)",False,6
+Minister of State (Department of Energy and Climate Change),False,6
+Minister of State (Department of Health),False,6
+Minister of State (Home Office) (Immigration),False,6
+Parliamentary Under-Secretary (Department of Trade and Industry),False,6
+Parliamentary Under-Secretary of State (Department for Business and Trade),False,6
+"Parliamentary Under-Secretary of State (Department for Science, Innovation and Technology)",False,6
+"Secretary of State for Business, Energy and Industrial Strategy ",False,6
+"Secretary of State for Housing, Communities and Local Government",False,6
+Deputy Leader of the House of Commons,False,5
+Deputy Prime Minister,False,5
+Leader of the House of Commons and Lord Privy Seal,False,5
+"Minister of State (Department for Culture, Media and Sport)",False,5
+Minister of State (Europe),False,5
+Minister of State (Foreign and Commonwealth Office) ,False,5
+Minister of State (Home Office) (Security),False,5
+Minister of State (Ministry of Defence) (Minister for the Armed Forces),False,5
+Secretary of State for Communities and Local Government,False,5
+Minister for Intergovernmental Relations,False,4
+Minister of State (Department for International Trade),False,4
+Minister of State (London),False,4
+Minister of State (Ministry of Justice) (jointly with Home Office),False,4
+Parliamentary Secretary and Deputy Leader of the House of Commons,False,4
+Parliamentary Under Secretary of State (Ministry of Justice) (jointly with Home Office),False,4
+"Parliamentary Under-Secretary (Department for Business, Innovation and Skills) (Employment Relations, Consumer and Postal Affairs)",False,4
+Parliamentary Under-Secretary (Department for Education and Employment),False,4
+"Parliamentary Under-Secretary (Department for Environment, Transport and the Regions)",False,4
+Parliamentary Under-Secretary (Department for Transport) (Roads and Motoring),False,4
+Paymaster General (HM Treasury),False,4
+Secretary of State for Energy Security and Net Zero,False,4
+Secretary of State for Energy and Climate Change,False,4
+Secretary of State for International Trade and President of the Board of Trade,False,4
+"Secretary of State for Levelling Up, Housing and Communities",False,4
+"Secretary of State for Science, Innovation and Technology",False,4
+Financial Secretary to the Treasury and Paymaster General,False,3
+Minister for Women,False,3
+Minister for the Cabinet Office and Chancellor of the Duchy of Lancaster,False,3
+Minister of State (Communities and Local Government),False,3
+"Minister of State (Department for Business, Innovation and Skills) (Business and Enterprise)",False,3
+"Minister of State (Department for Business, Innovation and Skills) (Universities and Science)",False,3
+"Minister of State (Department for Business, Innovation, Science and Trade)",False,3
+Minister of State (Department for Communities and Local Government) (Housing),False,3
+"Minister of State (Department for Education) (Jointly with the Department for Business, Innovation and Skills)",False,3
+Minister of State (Department for International Development) (Joint with the Foreign and Commonwealth Office),False,3
+Minister of State (Department of Communities and Local Government) (Housing),False,3
+Minister of State (Department of Health) (Health Services),False,3
+Minister of State (Department of Social Security),False,3
+Parliamentary Secretary (Lord Chancellor's Department),False,3
+Parliamentary Under-Secretary (Cabinet Office),False,3
+Parliamentary Under-Secretary (Department for Communities and Local Government) (Planning),False,3
+Parliamentary Under-Secretary (Department of Employment),False,3
+Parliamentary Under-Secretary (Ministry of Defence) (Minister for Veterans and People),False,3
+Parliamentary Under-Secretary (Ministry of Defence) (Minister for the Armed Forces),False,3
+Parliamentary Under-Secretary (Ministry of Defence) (Veterans),False,3
+Parliamentary Under-Secretary of State (Department for Education) (Equalities),False,3
+Paymaster General,False,3
+President of the Board of Trade,False,3
+"Prime Minister, First Lord of the Treasury and Minister for the Civil Service",False,3
+"Prime Minister, First Lord of the Treasury, Minister for the Civil Service, and Minister for the Union",False,3
+Secretary of State for Business and Trade,False,3
+"Secretary of State for Business, Innovation and Skills",False,3
+Secretary of State for Exiting the European Union,False,3
+Secretary of State for Foreign and Commonwealth Affairs,False,3
+Foreign Secretary and First Secretary of State,False,2
+Lords Spokesperson (Cabinet Office),False,2
+Minister for Equalities,False,2
+Minister for Equalities (Department for Education),False,2
+"Minister of State (Business, Energy and Industrial Strategy) (Energy and Clean Growth)",False,2
+Minister of State (Cabinet Office) (Attends Cabinet),False,2
+Minister of State (Cabinet Office) (Minister without Portfolio),False,2
+Minister of State (Department for Business and Trade) (jointly with the Cabinet Office),False,2
+"Minister of State (Department for Business, Energy and Industrial Strategy) (Universities and Science) (Joint with the Department for Education)",False,2
+"Minister of State (Department for Business, Innovation and Skills)",False,2
+"Minister of State (Department for Business, Innovation and Skills) (Jointly with the Department for Education)",False,2
+"Minister of State (Department for Digital, Culture, Media and Sport) (Digital Policy)",False,2
+Minister of State (Department for Transport) (Rail and Aviation),False,2
+Minister of State (Department for Work and Pensions) (Cabinet),False,2
+Minister of State (Department for Work and Pensions) (Employment and Welfare Reform),False,2
+Minister of State (Department for Work and Pensions) (Work),False,2
+Minister of State (Department of Health) (Public Health),False,2
+Minister of State (Department of Trade and Industry),False,2
+Minister of State (Development),False,2
+"Minister of State (Education and Skills) (Lifelong Learning, Further and Higher Education)",False,2
+Minister of State (Education and Skills) (Schools),False,2
+"Minister of State (Foreign and Commonwealth Office) (South East Asia/Far East, India and Nepal, Latin America, Falklands, Australasia and Pacific, Commonwealth)",False,2
+Minister of State (HM Treasury) (also in the Home Office),False,2
+Minister of State (Home Office) (Policing) (Jointly with the Ministry of Justice),False,2
+Minister of State (Home Office) (Security) (Jointly with the Cabinet Office),False,2
+Minister of State (Industry and the Regions),False,2
+Minister of State (Minister for Europe),False,2
+Minister of State (Minister for Housing),False,2
+"Minister of State (Ministry of Agriculture, Fisheries and Food)",False,2
+Minister of State (Regional Affairs) (West Midlands),False,2
+Minister of State (Regional Affairs) (Yorkshire and the Humber),False,2
+Minister of State (e-Commerce & Competitiveness),False,2
+Minister of State for Portsmouth,False,2
+Parliamentary Secretary (Duchy of Lancaster Office),False,2
+Parliamentary Secretary (HM Treasury),False,2
+Parliamentary Secretary (Privy Council Office),False,2
+"Parliamentary Under Secretary of State (Foreign, Commonwealth and Development Office) (Minister for Equalities)",False,2
+"Parliamentary Under-Secretary (Department for Business, Innovation and Skills)",False,2
+Parliamentary Under-Secretary (Department for Constitutional Affairs),False,2
+Parliamentary Under-Secretary (Department for Education and Skills),False,2
+Parliamentary Under-Secretary (Department of Education and Science),False,2
+Parliamentary Under-Secretary (Department of Health and Social Security),False,2
+Parliamentary Under-Secretary (Department of Health) (Care Services),False,2
+Parliamentary Under-Secretary (Department of Industry),False,2
+Parliamentary Under-Secretary (Foreign and Commonwealth Office) (Joint with the Department for International Development),False,2
+Parliamentary Under-Secretary (Home Office) (Crime Reduction),False,2
+"Parliamentary Under-Secretary (Housing, Communities and Local Government) (Minister for Equalities)",False,2
+Parliamentary Under-Secretary (Lord Chancellor's Department),False,2
+Parliamentary Under-Secretary (Welsh Office),False,2
+"Parliamentary Under-Secretary of State (Culture, Media and Sport) (Women and Equalities) (jointly with the Department for Business, Innovation and Skills)",False,2
+"Parliamentary Under-Secretary of State (Department for Culture, Media and Sport)",False,2
+Parliamentary Under-Secretary of State (jointly with the Ministry of Defence),False,2
+Prime Minister and First Lord of the Treasury,False,2
+Secretary of State for Social Security,False,2
+Secretary of State for Trade and Industry,False,2
+COP26 President (Cabinet Office),False,1
+Chancellor of the Exchequer and First Secretary of State,False,1
+Deputy Leader of the House of Commons (Privy Council Office),False,1
+"Deputy Prime Minister, Lord President of the Council (Cabinet Office) (with Special Responsibility for Political and Constitutional Reform)",False,1
+Exchequer Secretary (Cabinet Office) (Jointly with HM Treasury),False,1
+"Financial Secretary (HM Treasury) (also in the Department for Business, Innovation and Skills)",False,1
+First Secretary of State and Leader of the House of Commons,False,1
+First Secretary of State and Minister for the Cabinet Office,False,1
+"First Secretary of State, Chancellor of the Duchy of Lancaster, and Minister for the Cabinet Office",False,1
+Lord Chamberlain (HM Household),False,1
+Lord President of the Council and Leader of the House of Commons (Privy Council Office),False,1
+Lords Spokesperson (Northern Ireland Office),False,1
+Lords Spokesperson (Scotland Office),False,1
+Lords Spokesperson (Wales Office),False,1
+Minister (Cabinet Office) (Also Minister for Olympics and Paymaster General),False,1
+Minister (Cabinet Office) and Chancellor of the Duchy of Lancaster,False,1
+"Minister (Department for Environment, Food and Rural Affairs) (Environment)",False,1
+Minister (Department for Work and Pensions) (Work),False,1
+Minister (Department of Environment) (Environment and Countryside),False,1
+Minister (Department of Environment) (Housing & Construction),False,1
+Minister (Department of Environment) (Housing),False,1
+Minister (Department of Environment) (Local Government),False,1
+Minister (Department of Social Security) (Disabled),False,1
+Minister (Department of Social Security) (Welfare Reform),False,1
+Minister (Home Office) (Police and Crime Reduction),False,1
+Minister (Office of the Deputy Prime Minister) (Communities and Local Government),False,1
+Minister (Office of the Deputy Prime Minister) (London),False,1
+Minister for Afghan resettlement,False,1
+Minister for Equality,False,1
+Minister for Faith,False,1
+Minister for Government Policy (Cabinet Office),False,1
+Minister for Government Policy and Chancellor of the Duchy of Lancaster,False,1
+"Minister of State (Business, Energy and Industrial Strategy) (Higher Education)",False,1
+Minister of State (Cabinet Office) (Head of the Number 10 Policy Unit),False,1
+"Minister of State (Cabinet Office) (Jointly with the Department for Business, Innovation, Science and Technology)",False,1
+Minister of State (Cabinet Office) (Jointly with the Department for Education),False,1
+"Minister of State (Cabinet Office) (Jointly with the Foreign, Commonwealth and Development Office)",False,1
+Minister of State (Cabinet Office) (Minister for Veterans' Affairs),False,1
+Minister of State (Cabinet Office) (Olympics and Paymaster General),False,1
+"Minister of State (Cabinet Office) (jointly with the Ministry of Housing, Communities and Local Government)",False,1
+Minister of State (Cabinet Office) and Chancellor of the Duchy of Lancaster,False,1
+Minister of State (Chief Secretary to the Prime Minister),False,1
+"Minister of State (Department for Business, Energy and Industrial Strategy) (Jointly with the Department for Education)",False,1
+"Minister of State (Department for Business, Enterprise and Regulatory Reform) (Competitiveness)",False,1
+"Minister of State (Department for Business, Enterprise and Regulatory Reform) (Employment Relations and Postal Affairs)",False,1
+"Minister of State (Department for Business, Enterprise and Regulatory Reform) (Energy)",False,1
+"Minister of State (Department for Business, Enterprise and Regulatory Reform) (Trade, Investment and Consumer Affairs) (also Department for International Development)",False,1
+"Minister of State (Department for Business, Innovation and Skills) (Decentralisation and Cities) (also in the Department for Communities and Local Government)",False,1
+"Minister of State (Department for Business, Innovation and Skills) (Further Education, Skills and Lifelong Learning) (also in the Department for Education)",False,1
+"Minister of State (Department for Business, Innovation and Skills) (Further Education, Skills, Apprenticeships and Consumer Affairs)  (also Department for Children, Schools and Families)",False,1
+"Minister of State (Department for Business, Innovation and Skills) (Higher Education and Intellectual Property)",False,1
+"Minister of State (Department for Business, Innovation and Skills) (Jointly with Department of Energy and Climate Change) ",False,1
+"Minister of State (Department for Business, Innovation and Skills) (Regional Economic Development and Co-ordination); (also in the Department for Communities and Local Government)",False,1
+"Minister of State (Department for Business, Innovation and Skills) (Trade and Investment)",False,1
+"Minister of State (Department for Children, Schools and Families) (Schools and Learners)",False,1
+"Minister of State (Department for Children, Schools and Families) (also Department for Business, Innovation and Skills)",False,1
+"Minister of State (Department for Communities and Local Government) (Decentralisation and Cities) (also in the Department for Business, Innovation and Skills)",False,1
+"Minister of State (Department for Communities and Local Government) (Housing, Planning and London)",False,1
+"Minister of State (Department for Communities and Local Government) (Local Government) (also in the Department for Business, Innovation and Skills)",False,1
+"Minister of State (Department for Culture, Media and Sport) (Creative Industries & Tourism)",False,1
+"Minister of State (Department for Culture, Media and Sport) (Culture and Tourism)",False,1
+"Minister of State (Department for Culture, Media and Sport) (Culture)",False,1
+"Minister of State (Department for Culture, Media and Sport) (Culture, Creative Industries and Tourism)",False,1
+"Minister of State (Department for Culture, Media and Sport) (Digital Policy)",False,1
+Minister of State (Department for Education and Employment),False,1
+Minister of State (Department for Education and Employment) (New Deal and for Women),False,1
+Minister of State (Department for Education) (Children and Families),False,1
+Minister of State (Department for Education) (Higher and Further Education),False,1
+Minister of State (Department for Education) (Jointly with the Cabinet Office),False,1
+"Minister of State (Department for Environment, Food and Rural Affairs) (Environment)",False,1
+"Minister of State (Department for Environment, Food and Rural Affairs) (Farming and the Environment)",False,1
+"Minister of State (Department for Environment, Food and Rural Affairs) (Local Environment, Marine and Animal Welfare)",False,1
+"Minister of State (Department for Environment, Food and Rural Affairs) (Rural Affairs)",False,1
+"Minister of State (Department for Environment, Transport and the Regions) (Environment)",False,1
+"Minister of State (Department for Environment, Transport and the Regions) (The Regions)",False,1
+Minister of State (Department for Exiting the European Union),False,1
+"Minister of State (Department for Innovation, Universities and Skills) (Higher Education & Intellectual Property)",False,1
+Minister of State (Department for International Trade) (and Minister for London),False,1
+Minister of State (Department for Work and Pensions) (Disabled People),False,1
+Minister of State (Department for Work and Pensions) (Pensions Reform) and Minister (Yorkshire and the Humber),False,1
+Minister of State (Department of Communities and Local Government) (Housing and Planning),False,1
+Minister of State (Department of Communities and Local Government) (Local Government and Community Cohesion),False,1
+Minister of State (Department of Communities and Local Government) (Local Government),False,1
+Minister of State (Department of Constitutional Affairs),False,1
+Minister of State (Department of Education) (Apprenticeships and Skills),False,1
+"Minister of State (Department of Energy and Climate Change) (Jointly with Department for Business, Innovation and Skills)",False,1
+Minister of State (Department of Health) (Delivery and Quality),False,1
+Minister of State (Department of Industry),False,1
+"Minister of State (Department of National Heritage/Department for Culture, Media and Sport)",False,1
+Minister of State (Department of Trade and Industry) (Trade) (also Foreign and Commonwealth Office),False,1
+"Minister of State (Department of Transport, Local Government and Regions) (Local Government)",False,1
+"Minister of State (Department of Transport, Local Government and Regions) (Transport)",False,1
+Minister of State (Education and Skills) (Children),False,1
+Minister of State (Education and Skills) (School Standards),False,1
+"Minister of State (Employment Relations, Industry & the Regions)",False,1
+Minister of State (Energy and Competitiveness in Europe),False,1
+Minister of State (Energy and Industry),False,1
+Minister of State (Energy),False,1
+Minister of State (Foreign and Commonwealth Office) (European issues and NATO),False,1
+Minister of State (Foreign and Commonwealth Office) (Trade and Investment),False,1
+Minister of State (Foreign and Commonwealth Office) (Trade) (also Department of Trade and Industry),False,1
+"Minister of State (Foreign, Commonwealth and Development Office) (Minister for Development and Africa)",False,1
+"Minister of State (Foreign, Commonwealth and Development Office) (Minister for Development)",False,1
+"Minister of State (Foreign, Commonwealth and Development Office) (jointly with Department for Levelling Up, Housing and Communities)",False,1
+Minister of State (Government Equalities Office),False,1
+Minister of State (Government Equalities Office) (also in the Ministry of Justice),False,1
+Minister of State (Home Office) (Borders and Immigration),False,1
+Minister of State (Home Office) (Borders and Immigration) (also in HM Treasury),False,1
+Minister of State (Home Office) (Crime and Policing),False,1
+Minister of State (Home Office) (Immigration and Asylum),False,1
+"Minister of State (Home Office) (Immigration, Citizenship and Nationality)",False,1
+Minister of State (Home Office) (Policing and the Fire Service),False,1
+"Minister of State (Home Office) (Policing, Crime & Security)",False,1
+"Minister of State (Home Office) (Policing, Security and Community Safety)",False,1
+Minister of State (Home Office) (Security and Immigration),False,1
+Minister of State (International Trade),False,1
+Minister of State (Minister for Brexit Opportunities and Government Efficiency),False,1
+Minister of State (Minister for Climate),False,1
+Minister of State (Minister for Illegal Migration),False,1
+Minister of State (Minister for Legal Migration and Delivery),False,1
+Minister of State (Minister for Women and Equalities) ,False,1
+Minister of State (Ministry of Defence) (Armed Services),False,1
+Minister of State (Ministry of Defence) (Defence Procurement),False,1
+Minister of State (Ministry of Defence) (Procurement),False,1
+Minister of State (Ministry of Housing Communities and Local Government) (Equalities),False,1
+Minister of State (Ministry of Justice) (also in Government Equalities Office),False,1
+Minister of State (Office of the Deputy Prime Minister) (Housing and Planning),False,1
+Minister of State (Office of the Deputy Prime Minister) (Local Government),False,1
+Minister of State (Office of the Deputy Prime Minister) (Local and Regional Government),False,1
+Minister of State (Regional Affairs) (London),False,1
+Minister of State (Regional Affairs) (North East) ,False,1
+Minister of State (Regional Affairs) (North West) ,False,1
+Minister of State (Regional Affairs) (South West),False,1
+Minister of State (Science and Innovation),False,1
+Minister of State (Scotland Office),False,1
+Minister of State (Treasury) (City),False,1
+"Minister of State for Culture and the Digital Economy (Jointly with Department for Business, Innovation and Skills)",False,1
+Minister of State for Culture and the Digital Economy (Jointly with Department for Culture Media and Sport),False,1
+Minister on Leave (Attorney General),False,1
+Minister on Leave (Minister of State),False,1
+Minister on Leave (Secretary of State),False,1
+Minister without Portfolio (Cabinet Office) and Labour Party Chair,False,1
+Parliamentary Secretary (Cabinet Office) (Head of the Number 10 Policy Unit),False,1
+Parliamentary Secretary (Cabinet Office) (Third Sector),False,1
+Parliamentary Secretary (Cabinet Office) (Young Citizens and Youth Engagement),False,1
+Parliamentary Secretary (Government Equalities office) (also in the Ministry of Justice),False,1
+Parliamentary Secretary (Home office),False,1
+Parliamentary Secretary (Minister for Policy and Head of the Prime Minister’s Policy Unit),False,1
+"Parliamentary Secretary (Ministry of Agriculture, Fisheries and Food)",False,1
+Parliamentary Secretary (Ministry of Transport),False,1
+"Parliamentary Secretary and Parliamentary Under-Secretary of State (Cabinet Office) (Jointly with the Ministry for Housing, Communities and Local Government)",False,1
+Parliamentary Under Secretary for Department for Communities and Local Government (Jointly with Home Office and Department for International Development),False,1
+Parliamentary Under Secretary for Department for International Development (Jointly with Home Office and Department for Communities and Local Government),False,1
+Parliamentary Under Secretary for Home Office (Jointly with Department for Communities and Local Government and Department for International Development),False,1
+Parliamentary Under Secretary of State (Department for Business and Trade) (Minister for Equalities),False,1
+Parliamentary Under Secretary of State (Department for Business and Trade) (Minister for Women),False,1
+"Parliamentary Under-Secretary (Department for Business, Enterprise and Regulatory Reform) (Trade and Consumer Affairs) (also Department for International Development)",False,1
+"Parliamentary Under-Secretary (Department for Business, Innovation and Skills) (Business and Regulatory Reform)",False,1
+"Parliamentary Under-Secretary (Department for Business, Innovation and Skills) (Culture, Communications and Creative Industries) (jointly with the Department for Culture, Media and Sport)",False,1
+"Parliamentary Under-Secretary (Department for Business, Innovation and Skills) (Digital Britain) (also HM Treasury)",False,1
+"Parliamentary Under-Secretary (Department for Children, Schools and Families) (14-19 Reform and Apprenticeships)",False,1
+"Parliamentary Under-Secretary (Department for Children, Schools and Families) (Children, Young People and Families)",False,1
+"Parliamentary Under-Secretary (Department for Children, Schools and Families) (Schools)",False,1
+Parliamentary Under-Secretary (Department for Communities and Local Government) (Local Government),False,1
+Parliamentary Under-Secretary (Department for Communities and Local Government) (Women and Equality),False,1
+Parliamentary Under-Secretary (Department for Constitutional Affairs) (Scotland),False,1
+"Parliamentary Under-Secretary (Department for Culture, Media and Sport) (Sport and the Olympics)",False,1
+"Parliamentary Under-Secretary (Department for Culture, Media and Sport) (Sport)",False,1
+Parliamentary Under-Secretary (Department for Education and Employment) (Employment and Equal Opportunities),False,1
+Parliamentary Under-Secretary (Department for Education and Skills) (Children and Families),False,1
+Parliamentary Under-Secretary (Department for Education and Skills) (Schools),False,1
+Parliamentary Under-Secretary (Department for Education and Skills) (Skills and Vocational Education),False,1
+"Parliamentary Under-Secretary (Department for Education) (Jointly with the Department for Business, Innovation and Skills)",False,1
+"Parliamentary Under-Secretary (Department for Environment, Food and Rural Affairs) (Biodiversity, Landscape and Rural Affairs)",False,1
+"Parliamentary Under-Secretary (Department for Environment, Food and Rural Affairs) (Climate Change, Biodiversity and Waste)",False,1
+"Parliamentary Under-Secretary (Department for Environment, Food and Rural Affairs) (Local Environment, Marine and Animal Welfare)",False,1
+"Parliamentary Under-Secretary (Department for Environment, Food and Rural Affairs) (Marine and Natural Environment)",False,1
+"Parliamentary Under-Secretary (Department for Environment, Food and Rural Affairs) (Rural Affairs and Environment)",False,1
+"Parliamentary Under-Secretary (Department for Environment, Food and Rural Affairs) (jointly with the Department for International Development)",False,1
+"Parliamentary Under-Secretary (Department for Innovation, Universities and Skills) (Skills)",False,1
+Parliamentary Under-Secretary (Department for International Trade) (Minister for Equalities),False,1
+Parliamentary Under-Secretary (Department for International Trade) (Minister for Women),False,1
+Parliamentary Under-Secretary (Department for Transport) (Regional and Local Transport),False,1
+Parliamentary Under-Secretary (Department of Energy and Climate Change),False,1
+Parliamentary Under-Secretary (Department of Energy),False,1
+Parliamentary Under-Secretary (Department of National Heritage) (Sport),False,1
+Parliamentary Under-Secretary (Department of Social Security) (Women),False,1
+Parliamentary Under-Secretary (Department of Trade),False,1
+"Parliamentary Under-Secretary (Department of Transport, Local Government and Regions)",False,1
+Parliamentary Under-Secretary (Employment Relations & Postal Services),False,1
+Parliamentary Under-Secretary (Energy and Climate Change),False,1
+Parliamentary Under-Secretary (Europe),False,1
+Parliamentary Under-Secretary (Foreign and Commonwealth Office) (Overseas Development),False,1
+Parliamentary Under-Secretary (Government Equalities Office),False,1
+Parliamentary Under-Secretary (Home Office) (Identity),False,1
+Parliamentary Under-Secretary (Home Office) (Minister for Prisons and Probation),False,1
+"Parliamentary Under-Secretary (Ministry of Justice) (Jointly with the Department for Culture, Media and Sport)",False,1
+Parliamentary Under-Secretary (Ministry of Justice) (Prisons and Probation),False,1
+Parliamentary Under-Secretary (Office of the Deputy Prime Minister),False,1
+Parliamentary Under-Secretary (Office of the Deputy Prime Minister) (Regeneration and Regional Developement),False,1
+Parliamentary Under-Secretary (Scotland Office) (jointly with the Northern Ireland Office),False,1
+Parliamentary Under-Secretary (Scottish Office),False,1
+Parliamentary Under-Secretary (Trade and Industry) (Delivery and Efficiency),False,1
+Parliamentary Under-Secretary (Trade and Industry) (Employment Relations and Consumer Affairs),False,1
+Parliamentary Under-Secretary (Trade and Industry) (Women and Equality),False,1
+"Parliamentary Under-Secretary of State (Department for Business, Innovation, Science and Trade) (Jointly with the Department for Energy Security and Net Zero) ",False,1
+Parliamentary Under-Secretary of State (Department for Communities and Local Government) (Northern Powerhouse),False,1
+Parliamentary Under-Secretary of State (Department for Education) (Women and Equalities) ,False,1
+Parliamentary Under-Secretary of State (Department for Work and Pensions) (Disabled People),False,1
+"Parliamentary Under-Secretary(Department for International Development) (Trade Policy) (also Business, Enterprise and Regulatory Reform)",False,1
+Prime Minister's Special Representative to Cyprus,False,1
+"Secretary of State for Business, Innovation, Science and Trade",False,1
+"Secretary of State for Children, Schools and Families",False,1
+Secretary of State for Education and Employment,False,1
+Secretary of State for Education and Science,False,1
+Secretary of State for Education and Skills,False,1
+Secretary of State for Employment,False,1
+"Secretary of State for Innovation, Universities and Skills",False,1
+Secretary of State for National Heritage,False,1
+Secretary of State for Scottish Office,False,1
+Secretary of State for Social Security and Minister for Women,False,1
+Secretary of State for Trade,False,1
+Secretary of State in the Cabinet Office,False,1
+Solicitor General (Law Officers),False,1
+Special Envoy for Forestry,False,1

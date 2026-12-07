@@ -1,0 +1,6 @@
+step,chamber,westminster_hall,committee_evidence,total
+n_entries,723699,124268,27436,875403
+n_sentences,5837509,2205421,117269,8160199
+entries_under_window_size,158447,11187,6064,175698
+unterminated_merges,1715,108,27,1850
+n_windows,4574462,1969924,69824,6614210

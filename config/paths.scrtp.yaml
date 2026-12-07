@@ -1,0 +1,9 @@
+profile: scrtp
+raw:        "/storage/politics/poukfr/diss_data/raw"
+interim:    "/storage/politics/poukfr/diss_data/interim"
+processed:  "/storage/politics/poukfr/diss_data/processed"
+models:     "/storage/politics/poukfr/diss_data/models"
+embeddings: "/storage/politics/poukfr/diss_data/embeddings"
+derived:    "/storage/politics/poukfr/diss_data/derived"
+outputs:    "${REPO}/06_Outputs"
+logs:       "${REPO}/05_SRC/hpc/logs"
