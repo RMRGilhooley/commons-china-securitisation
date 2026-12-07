@@ -131,6 +131,21 @@ embedding:
 retrieval:
   tau_star: null                       # TODO per-topic, from calibration (F1-optimal)
   tau_bootstrap_B: 1000
+  # How tau*_c is chosen (decision log 2026-12-07). Score = a window's maximum cosine similarity to the
+  # topic's reference phrases; a window is retrieved if score >= tau.
+  calibration:
+    sample_half: development           # tau chosen here; every reported validation statistic uses the held-out half
+    relevance: agreed                  # relevance codes after discussion
+    metric: f1                         # 2PR / (P + R)
+    weights: design                    # precision and recall weighted by w_h = N_h / n_h (estimates for the whole corpus)
+    candidates: observed_scores        # every distinct score in the topic's development half
+    ties: midpoint                     # several thresholds with the top F1: midpoint of the lowest and highest
+    bootstrap:                         # interval for tau*_c (tau_bootstrap_B draws)
+      resample: within_strata
+      cluster: mp                      # an MP's coded windows are drawn together
+    min_relevant_dev: 10               # if a topic's development half has fewer agreed-relevant windows than this
+                                       # (raw count), that topic uses the shared threshold
+    shared_threshold: max_mean_f1      # one tau for all topics, maximising the mean of the topics' F1 (also a robustness check)
 
 axes:
   anchors_per_pole_target: 20         # full-sentence, topic-neutral anchors (decision log 2026-11-27)
