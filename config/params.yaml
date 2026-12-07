@@ -199,6 +199,26 @@ leadscore:
   # H3 covariates. Added 2026-11-27; see decision log entry of that date.
   covariates:
     three_way_marginal_pp: 20      # flag if (winner's share - third-placed share) <= 20 percentage points
+    # Party at t - eta (Members API name), as dummies; every other party pooled. Decision log 2026-12-07.
+    party:
+      categories:
+        Conservative: ["Conservative"]
+        Labour: ["Labour", "Labour (Co-op)"]
+      other: "Other"               # all remaining parties, Independents included
+      reference: Conservative
+  # Missing covariates (H3). Only age can be missing: 75 Members, all first elected July 2024
+  # (0.6% of entries). Decision log 2026-12-07.
+  missing_age: complete_case       # MP-quarters without age are dropped from the model with age terms
+  missing_age_sensitivity: drop_age_terms   # the same model without D x age, on every MP-quarter
+  # Outliers (H3). No observations are removed. Decision log 2026-12-07.
+  outliers:
+    remove: false
+    winsorise_robustness:          # robustness only: D and Y clipped at these percentiles of the stacked sample
+      vars: [D, Y]
+      lower_pct: 1
+      upper_pct: 99
+    influence_robustness: leave_one_mp_out   # role terms re-estimated without each role holder in turn
+                                             # (conventional two-way clustered SE); range of gamma reported
 
 # Stage 22_roles: dated roles joined to every entry (decision log 2026-11-27).
 roles:
