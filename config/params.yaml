@@ -174,12 +174,18 @@ validation:
   shortfall: next_band_up            # a stratum smaller than its allocation is taken whole; the rest moves up a band
   split_within_strata: true          # development / held-out halves drawn within each stratum
   china_top_up: {relevant_min: 250, n: 100, bands: 3}   # if fewer agreed relevant, draw 100 more from keyword strata of bands 1-3
-  # Stratification only, not the retrieval rule. Case-sensitive whole words, as feasibility.china_keywords
-  # (which is the China list).
-  topic_keywords:                    # TODO: written by the author before sampling
-    russia: null
-    germany: null
-    net_zero: null
+  # Stratification only, not the retrieval rule. Case-sensitive whole words; a hyphenated form matches
+  # only if it is listed itself (feasibility.keyword_pattern). The China list is feasibility.china_keywords.
+  # Lists written by the author; decision log 2026-12-08.
+  topic_keywords:
+    russia: ["Russia", "Russian", "Russians", "Russia-Ukraine", "Moscow", "Kremlin", "Putin", "Crimea",
+             "Crimean", "Donbas", "Navalny", "Skripal", "Litvinenko", "Novichok"]
+    germany: ["Germany", "German", "Germans", "German-built", "Berlin", "Bundestag", "Bundeswehr",
+              "Bundesbank", "Merkel", "Scholz", "Merz"]
+    net_zero: ["net zero", "Net Zero", "net-zero", "Climate Change Act", "Climate Change Committee",
+               "Committee on Climate Change", "carbon budget", "carbon budgets", "decarbonisation",
+               "Decarbonisation", "decarbonise", "decarbonising", "greenhouse gas", "greenhouse gases",
+               "Paris Agreement", "Paris agreement", "COP26"]
   double_coding: all                 # both coders code every item; was n_double_coded: 60
   heldout_fraction: 0.5
   krippendorff_alpha_min: 0.80        # corrected from 0.75 on 2026-11-27 to match the pre-analysis plan (decision log)
@@ -282,9 +288,9 @@ roles:
 # Added 2026-11-27; see decision log entry of that date.
 feasibility:
   china_keywords: ["China", "Chinese", "Beijing", "PRC", "People's Republic of China", "Hong Kong",
-                   "Hongkonger", "Hongkongers", "Taiwan", "Taiwanese", "Xinjiang", "Uyghur", "Uyghurs",
-                   "Uighur", "Uighurs", "Tibet", "Tibetan", "Huawei", "Xi Jinping", "CCP", "Shanghai",
-                   "Macau", "TikTok"]
+                   "Hongkonger", "Hongkongers", "Hong Kongers", "Taiwan", "Taiwanese", "Xinjiang", "Uyghur",
+                   "Uyghurs", "Uighur", "Uighurs", "Tibet", "Tibetan", "Tibetans", "Huawei", "Xi",
+                   "Xi Jinping", "CCP", "Shanghai", "Macau", "TikTok"]   # Hong Kongers, Tibetans, Xi added 2026-12-08
 
 rq1:                                   # topic comparison (decision log 2026-11-27)
   period: quarter

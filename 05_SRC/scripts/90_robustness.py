@@ -69,7 +69,7 @@ def main() -> None:
         # The real split of China entries across groups, from the roles stage (22_roles summary),
         # run under its own seed tags and appended, so the assumed-split rows are unchanged.
         real = real_counts(monthly, pd.read_csv(out / "roles_china_monthly_by_group.csv"))
-        reps_g = args.reps or 200
+        reps_g = args.reps or 1000   # 1,000 per scenario (decision log 2026-12-08; was 200)
         runs = [run_granger_calibrated(params, monthly, reps=reps_g),
                 run_granger_calibrated(params, monthly, reps=reps_g, real=real, seed_tag=812)]
         g_reps, g_sum = (pd.concat([r[i] for r in runs], ignore_index=True) for i in (0, 1))
@@ -92,9 +92,9 @@ def main() -> None:
 
         share = float(summ["mp_china_month_share_mean"])
         wcb = params["leadscore"]["wild_bootstrap"]   # wild cluster bootstrap on the same simulated data
-        runs = [run_leadscore_calibrated(params, monthly, share, reps=args.reps or 100, bootstrap=wcb),
+        runs = [run_leadscore_calibrated(params, monthly, share, reps=args.reps or 1000, bootstrap=wcb),
                 # a select-committee-sized role group (two committees of 11), own seed tag
-                run_leadscore_calibrated(params, monthly, share, reps=args.reps or 100,
+                run_leadscore_calibrated(params, monthly, share, reps=args.reps or 1000,
                                          d=LeadDesign(n_roles=22), seed_tag=853, bootstrap=wcb)]
         l_reps, l_sum = (pd.concat([r[i] for r in runs], ignore_index=True) for i in (0, 1))
         l_reps.to_csv(out / "sim_power_cal_leadscore_reps.csv", index=False)

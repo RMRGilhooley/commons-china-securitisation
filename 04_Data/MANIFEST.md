@@ -2,7 +2,7 @@
 
 | Path (SCRTP or local) | SHA-256 (first 16) | Producing script | Git commit | Date | Note |
 |---|---|---|---|---|---|
-| `/storage/politics/poukfr/diss_data/derived/feasibility/china_mp_month.parquet` | `1275051f116ee179` | 05_SRC/scripts/27_feasibility.py | c6bf82f | 2026-12-07 | China keyword counts per MP and sitting month: 87096 rows |
+| `/storage/politics/poukfr/diss_data/derived/feasibility/china_mp_month.parquet` | `ea44d83e1154ab3f` | 05_SRC/scripts/27_feasibility.py | 84ca388 | 2026-12-08 | China keyword counts per MP and sitting month: 87096 rows |
 | `/storage/politics/poukfr/diss_data/derived/roles/spells.parquet` | `38cc1bc622ede9c4` | 05_SRC/scripts/22_roles.py | c6bf82f | 2026-12-07 | dated role spells: 17068 rows, 1435 Members |
 | `/storage/politics/poukfr/diss_data/interim/clean/clean_2010.json` | `c80ab6477b1c4fee` | 05_SRC/scripts/20_clean.py | c6bf82f | 2026-12-07 | clean diagnostics 2010 |
 | `/storage/politics/poukfr/diss_data/interim/clean/clean_2011.json` | `507628dd6abd088c` | 05_SRC/scripts/20_clean.py | c6bf82f | 2026-12-07 | clean diagnostics 2011 |
