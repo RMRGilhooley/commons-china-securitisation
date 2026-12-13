@@ -125,8 +125,8 @@ embedding:
   instruction_template: "Instruct: {task}\nQuery:{text}"
   retrieval_task: "Given a topic, retrieve passages from UK House of Commons debates and select committee evidence that discuss it"
   chunk_size: 20000                    # windows per output chunk (resume unit); fixed once the run starts
-  batch_size: 64                       # TODO tune on SCRTP GPU (test job): max windows per batch
-  max_batch_tokens: 32768              # TODO tune on SCRTP GPU (test job): padded tokens per batch
+  batch_size: 16                       # max windows per batch; from the sizing test on Blythe (decision log 2026-12-09)
+  max_batch_tokens: 16384              # padded tokens per batch; same test
 
 retrieval:
   tau_star: null                       # TODO per-topic, from calibration (F1-optimal)
@@ -135,7 +135,7 @@ retrieval:
   # topic's reference phrases; a window is retrieved if score >= tau.
   calibration:
     sample_half: development           # tau chosen here; every reported validation statistic uses the held-out half
-    relevance: agreed                  # relevance codes after discussion
+    relevance: author                  # the author's relevance codes (sole human coder); was agreed (decision log 2026-12-13)
     metric: f1                         # 2PR / (P + R)
     weights: design                    # precision and recall weighted by w_h = N_h / n_h (estimates for the whole corpus)
     candidates: observed_scores        # every distinct score in the topic's development half
@@ -143,9 +143,11 @@ retrieval:
     bootstrap:                         # interval for tau*_c (tau_bootstrap_B draws)
       resample: within_strata
       cluster: mp                      # an MP's coded windows are drawn together
-    min_relevant_dev: 10               # if a topic's development half has fewer agreed-relevant windows than this
-                                       # (raw count), that topic uses the shared threshold
+    min_relevant_dev: 10               # if a topic's development half has fewer windows coded relevant by the author
+                                       # than this (raw count), that topic uses the shared threshold
     shared_threshold: max_mean_f1      # one tau for all topics, maximising the mean of the topics' F1 (also a robustness check)
+    llm_relevance_check: true          # robustness: tau*_c set from the LLM coders' relevance codes, hypothesis tests
+                                       # repeated (decision log 2026-12-13)
 
 axes:
   anchors_per_pole_target: 20         # full-sentence, topic-neutral anchors (decision log 2026-11-27)
@@ -173,7 +175,7 @@ validation:
       n_no_keyword:      [5, 5, 5]
   shortfall: next_band_up            # a stratum smaller than its allocation is taken whole; the rest moves up a band
   split_within_strata: true          # development / held-out halves drawn within each stratum
-  china_top_up: {relevant_min: 250, n: 100, bands: 3}   # if fewer agreed relevant, draw 100 more from keyword strata of bands 1-3
+  china_top_up: {relevant_min: 250, n: 100, bands: 3}   # if fewer coded relevant by the author, draw 100 more from keyword strata of bands 1-3
   # Stratification only, not the retrieval rule. Case-sensitive whole words; a hyphenated form matches
   # only if it is listed itself (feasibility.keyword_pattern). The China list is feasibility.china_keywords.
   # Lists written by the author; decision log 2026-12-08.
@@ -186,10 +188,128 @@ validation:
                "Committee on Climate Change", "carbon budget", "carbon budgets", "decarbonisation",
                "Decarbonisation", "decarbonise", "decarbonising", "greenhouse gas", "greenhouse gases",
                "Paris Agreement", "Paris agreement", "COP26"]
-  double_coding: all                 # both coders code every item; was n_double_coded: 60
+  # Coding design (decision log 2026-12-13; replaces double_coding: all). The author is the only human
+  # coder and the human standard: HC_a is the author's score, tau* uses the author's relevance codes.
+  # Three open-weight LLMs code the same windows from the rubric as a check, never as the standard.
+  coding:
+    human: author_only
+    blind_to: [model_scores, stratum, keyword_flag, speaker, party, group, date]   # Members' names already masked
+    order: random
+    order_seed_tag: 901
+    lock: sha256_manifest            # author's codes hashed into MANIFEST before any LLM code exists; never revised
+    retest: {n: 100, within_strata: true, min_gap_days: 14, seed_tag: 902}   # blind to the first-pass codes
+  llm:
+    role: check                      # never sets HC_a or tau*, never decides the M1/M2 gate
+    n_models: 3                      # open-weight, different developers
+    families_excluded: [qwen]        # the embedding model's family (shared errors would inflate agreement)
+    # Panel chosen by the author on 13 Dec 2026 (decision log). Full precision (bf16), no quantisation. Weights are
+    # downloaded at the pinned revision to the GPU node's local disk in each job (never to the share) and checked
+    # against weights_sha256, which the fit test fills in.
+    models:
+      - key: olmo
+        name: "Olmo 3.1 32B Instruct"
+        developer: Ai2
+        hf_repo: "allenai/Olmo-3.1-32B-Instruct"
+        revision: "ac0587e4a7744a551c059d8cd17ba220bc940dae"   # 5 Jan 2026
+        allow_patterns: ["*.safetensors", "*.json", "*.jinja", "*.txt"]
+        tensor_parallel: 2           # 64.5 GB of weights over two L40s
+        chat_template_kwargs: {}
+        engine_kwargs: {}
+        weights_sha256:              # fit test job 1581479, 13 Dec 2026; each equals the Hub's published hash
+          model-00001-of-00014.safetensors: "76c4ff003d256af108eb106802d0a7d9c56e0aed971ad9833c42f9ff3d739658"
+          model-00002-of-00014.safetensors: "61b212b654fbd42e3f0feac629efe40ab4f06c5aa6b8f63a53139d586565e3c4"
+          model-00003-of-00014.safetensors: "a6adb4f3c8d0d66fe6ac59e9dc06d1c75e1aaddacbc9af4575a70bd4c854f031"
+          model-00004-of-00014.safetensors: "916989c288fc54234702ad554e2da03e10557a9351b8767fd70deef1f6eac65d"
+          model-00005-of-00014.safetensors: "ec1299445d7252628919ad972c4785431c687f918240161af3cd3d822f4a3b29"
+          model-00006-of-00014.safetensors: "e3dbed4eecd007d825368445058e3bc1e598f7c828ed3fa51d8ffd75d6b6c22e"
+          model-00007-of-00014.safetensors: "7425bb023430a8fd7a18311ae0d2740d5f65165d0f456ee07c1930020dbb6221"
+          model-00008-of-00014.safetensors: "32a037059f6291bc46bc24fd231b91f92b06153e201eee5409f07fc9d60b4b8e"
+          model-00009-of-00014.safetensors: "5c6f115eeaa8e9d5e77797d861183849085fa10a3b82b60b3e5863e975795964"
+          model-00010-of-00014.safetensors: "682fe995d4caa2822c59bc222e8d459cb7872d83391a0233a22817add08d4e38"
+          model-00011-of-00014.safetensors: "311cc3118f2f8f146b9739b8d480a20d02df623595a92a4b9a8414396dfa415a"
+          model-00012-of-00014.safetensors: "f3ac88d5fb5faaef4f56a55bfd4a6f522be1647e393ea7f8636ccf93676a4db2"
+          model-00013-of-00014.safetensors: "3a636d6dbb5330aa870e74d6d7b8d5acead97c217ae83b7e68814e77ab80228c"
+          model-00014-of-00014.safetensors: "24f12c4a96797ac6a1199bf7a88b0b00cdb88d89572216d2f1a8c83196cc5f29"
+      - key: gemma
+        name: "Gemma 4 31B-it"
+        developer: Google
+        hf_repo: "google/gemma-4-31B-it"
+        revision: "842da3794eaa0b77d5f08bae87a17459d91ff475"   # 20 Jul 2026
+        allow_patterns: ["*.safetensors", "*.json", "*.jinja"]
+        tensor_parallel: 2           # 62.5 GB
+        chat_template_kwargs: {enable_thinking: false}   # the template's default, stated explicitly
+        engine_kwargs: {}
+        weights_sha256:              # fit test job 1581519, 13 Dec 2026; each equals the Hub's published hash
+          model-00001-of-00002.safetensors: "eeef8791537bc04f110967c513149e037d2a9ae97d49add7291ebfa62806bbfa"
+          model-00002-of-00002.safetensors: "018912220f559f7025d60333e0996183cd538aa77ad6f4988a89ce47be681f10"
+      - key: ministral
+        name: "Ministral 3 14B Instruct (2512, BF16)"
+        developer: Mistral AI
+        hf_repo: "mistralai/Ministral-3-14B-Instruct-2512-BF16"   # Mistral's bf16 release; the main repo is FP8
+        revision: "e4cc03482199411cf0051723b3303e2c6a93c8b6"   # 24 Nov 2026
+        # Mistral's format, as Mistral recommends for vLLM (model card: --tokenizer_mode mistral
+        # --config_format mistral --load_format mistral): its own tokenizer (tekken.json, mistral_common),
+        # params.json and consolidated.safetensors. The fit test on the HF-format files (job 1581447) warned
+        # that their tokenizer.json has an incorrect regex pattern (decision log 2026-12-13, fit test).
+        allow_patterns: ["consolidated.safetensors", "*.json"]
+        tensor_parallel: 1           # 27.9 GB
+        chat_template_kwargs: {}
+        engine_kwargs: {tokenizer_mode: mistral, config_format: mistral, load_format: mistral}
+        weights_sha256:              # fit test job 1581478, 13 Dec 2026; equals the Hub's published hash
+          consolidated.safetensors: "52c3772c85a9fdd26ac51a2f42aae24316f7fc797a2e95fa5e45837876897b01"
+    engine: vllm
+    engine_version: "0.35.0"         # built per job from 05_SRC/hpc/env/llm_requirements.txt; lock file from the fit test
+    python: "3.11.3"                 # module Python/3.11.3-GCCcore-12.3.0, as for the embedding stage
+    dtype: bfloat16
+    # greedy. max_new_tokens: the longest reply in the fit test (abaadea, all three models) was 31 tokens and
+    # every reply ended on its own; 64 is about twice that, as in the fit test. A reply cut off at 64 is invalid.
+    decoding: {temperature: 0.0, max_new_tokens: 64}
+    structured_output: json_schema   # constrained decoding to the output schema
+    # Context limit and GPU memory, the same for every model (decision log 2026-12-13, context limit). At
+    # 32,768 tokens and 0.90, Gemma could not start (job 1581477: room for 13,568 tokens). The longest entry
+    # in the cleaned corpus is 15,614 words (875,403 entries, none over 18,000); the fit test's two long items
+    # (18,000 words, about 20,000 tokens) are longer, and 24,576 leaves room for the frozen prompt.
+    fit_test: {max_model_len: 24576, max_new_tokens: 64, gpu_memory_utilization: 0.95, seed_tag: 905}
+    # Two-GPU (tensor-parallel) runs. Blythe's L40s are linked over PCIe, without NVLink. In the fit test
+    # (jobs 1581446 olmo and 1581460 gemma, 13 Dec) both 31-32B models hung when their two GPUs first
+    # communicated: no weights loaded (685 MiB per GPU), GPUs spinning at 100% in a communication kernel.
+    # Traffic therefore goes through host memory: NCCL peer-to-peer off, vLLM's custom all-reduce off.
+    # Applied to every model (no effect with one GPU). Decision log 2026-12-13, two-GPU hang.
+    tensor_parallel_comm: {nccl_p2p_disable: true, custom_all_reduce: false}
+    # Coding prompts (config/prompts/README.md). The main prompt quotes the rubric verbatim (Appendix D and the
+    # supplement's edge-case tables); the paraphrases carry the same content in other words for the
+    # prompt-stability check. Rubric first, so every item shares the same prefix (cached by vLLM).
+    prompt:
+      status: frozen                 # checked by the author 13 Dec 2026; changes need a decision-log entry
+      dir: config/prompts
+      main: coder_v0_main.md
+      paraphrases: [coder_v1_paraphrase.md, coder_v2_paraphrase.md]
+      output_format: {states: output_states.txt, net_zero: output_net_zero.txt}   # same in every variant
+      sha256:                        # a test checks the files against these; update only with a decision-log entry
+        coder_v0_main.md: "5fce02c42abed1452fa07a32311104f449d65374a6649fba73fb6f6059d6b427"
+        coder_v1_paraphrase.md: "09846ccd6a5bd113eaf633ec55bc3dc9477394c9e84ed14419b53c05461d8582"
+        coder_v2_paraphrase.md: "2fa1697eb7607226dbf6fd1f7823e56c58a72d0520f424ed7fae777bf862a89e"
+        output_states.txt: "2f4022a91319bc63392eac4c4e373a7fc95b5c8610f2eba910492c39bb89e58d"
+        output_net_zero.txt: "97dd5e4c0ec8b35087d9a48265f671c2ada60d3b3f54dd7f1c05d0a91c78dba9"
+    input: same_as_author            # window + full speech, names masked, nothing in coding.blind_to
+    scores_on: all_windows           # both scores for every window; agreement computed on the author's relevant windows
+    aggregate: {scores: median, relevance: majority}   # each model also reported separately
+    invalid_output: missing          # that model's code missing for the window; the others are used;
+                                     # a 1-1 relevance split leaves the LLM relevance code missing
+    pilot: {n: 20, removed_from_frame: true, checks: format_only, seed_tag: 903}   # no accuracy checks, no tuning
+    prompt_stability: {paraphrases: 2, status: exploratory}   # files: prompt.paraphrases
+    audit: {relevance: all_disagreements, score_gap_min: 2,
+            classes: [author_error, llm_error, rubric_ambiguity]}   # after the lock; reported, changes no code
+    dsl:                             # exploratory M3/M4 by design-based supervised learning (Egami et al. 2023)
+      n_extra_china: 3000            # LLM-coded only; drawn from the China strata in the shares of strata.china
+      seed_tag: 904
   heldout_fraction: 0.5
   krippendorff_alpha_min: 0.80        # corrected from 0.75 on 2026-11-27 to match the pre-analysis plan (decision log)
   icc_min: 0.80
+  icc_form: "ICC(2,1)"               # two-way random, absolute agreement, single rater (was the average of two raters)
+  reliability_pairs: [author_retest, author_vs_llm]   # both reported against the thresholds above; not part of the gate
+  m1_report_disattenuated: true      # Spearman correction with the author's test-retest ICC; reported, does not decide
+  m1_m2_against_llm: true            # M1/M2 also computed against the LLM codes; reported, never decide the gate
   m1_rho_min: 0.65
   m2_bootstrap_B: 2000
   m3_delta: 0.15
@@ -306,7 +426,23 @@ timeseries:
   if_not_estimable: report_not_estimable_use_pairwise
   min_entries_per_group_month: 3       # else the group-month is missing (decision log 2026-11-27)
   max_missing_share: 0.10              # if any group exceeds it, all series use two-sitting-month periods
-  interp_max_gap: 2                    # periods; linear interpolation in the main analysis (decision log 2026-11-27)
+  interp_max_gap: 2                    # periods; largest interior gap filled, by either method (decision log 2026-11-27)
+  # Short gaps are filled by multiple imputation (EM with bootstrapping, as in Amelia II), recommended by the
+  # supervisor; linear interpolation is the robustness check. The calibrated simulation kept D1 within the
+  # Monte Carlo margin of 5% false positives, so multiple imputation is the main analysis. Decision log 2026-12-08.
+  gap_fill: multiple_imputation        # multiple_imputation | linear
+  mi:
+    algorithm: emb                     # EM with bootstrapping (Honaker, King and Blackwell 2011)
+    m: 20                              # imputations
+    lags: 1                            # lags of each group series in the imputation model
+    leads: 1                           # leads of each group series
+    polytime: 2                        # polynomial in time (quadratic)
+    ridge_prior_share: 0.01            # ridge prior = this share of the number of periods
+    tol: 1.0e-4                        # EM convergence (largest change in a parameter)
+    max_iter: 1000
+    seed_tag: 811
+    combine: d1                        # D1 (Li, Raghunathan and Rubin 1991), chosen by the calibrated simulation
+                                       # over D2 (decision log 2026-12-08, follow-up entry)
   pairwise_robustness: true            # two-group VARs (gov with each other group)
   pairwise_interpolate: true           # ... with gaps of up to interp_max_gap periods interpolated, as in the
                                        #     main analysis (was observed periods only; decision log 2026-11-28)
@@ -329,6 +465,9 @@ timeseries:
     wald_chi2: true
     hc3_f: true
     wild_bootstrap_B: 2000
+    # With multiple imputation, the bootstrap is applied to the D1-pooled statistic: each draw rebuilds all m
+    # completed series under the null and pools them; this p-value decides (decision log 2026-12-08).
+    bootstrap_statistic: d1_pooled
     # A directed test supports its hypothesis only if it rejects after Holm adjustment AND the sum of the
     # tested lag coefficients is positive; a significant negative sum is "precedence without convergence".
     # Decision log 2026-12-07.

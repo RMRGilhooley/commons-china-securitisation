@@ -18,6 +18,9 @@ dependencies:
   - pip:
       - pysbd==0.3.4
       - -e ../..   # installs hansard-sec from 05_SRC (pyproject.toml)
+# Exact versions of every package in the GPU venv (Blythe, Python/3.11.3-GCCcore-12.3.0 module): requirements.lock.txt,
+# the pip freeze of the SCRTP venv, installed with
+#   python -m pip install --no-cache-dir -r requirements.lock.txt --extra-index-url https://download.pytorch.org/whl/cu121
 # Stage 30_embed (SCRTP GPU jobs) installs these into the venv with pip, not from this file:
 #   python -m pip install --no-cache-dir torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
 #   python -m pip install --no-cache-dir transformers==4.51.3

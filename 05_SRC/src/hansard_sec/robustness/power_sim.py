@@ -132,28 +132,30 @@ def _hq(y: np.ndarray, L: int, start: int) -> float:
     return logdet + 2 * np.log(np.log(T)) * (K * X.shape[1]) / T
 
 
-def _hc3_f(X, y, cols) -> tuple[float, int, int]:
+def _hc3_parts(X, y, cols) -> tuple[np.ndarray, np.ndarray, int]:
+    """OLS coefficients `cols`, their HC3 covariance, and the residual df."""
     xtx_inv = np.linalg.inv(X.T @ X)
     b = xtx_inv @ X.T @ y
     u = y - X @ b
     h = np.einsum("ij,jk,ik->i", X, xtx_inv, X)
     meat = (X * (u / (1 - h))[:, None] ** 2).T @ X
     V = xtx_inv @ meat @ xtx_inv
-    r = b[cols]
-    W = float(r @ np.linalg.solve(V[np.ix_(cols, cols)], r))
-    return W / len(cols), len(cols), X.shape[0] - X.shape[1]
+    return b[cols], V[np.ix_(cols, cols)], X.shape[0] - X.shape[1]
 
 
-def granger_tests(y: np.ndarray, params: dict, groups: list[str] = GROUPS,
-                  tests: list[tuple[str, str]] | None = None) -> dict[tuple[str, str], float] | None:
-    """p-values of the directed tests (default: the six in TESTS) in a VAR of `groups`, or None if
-    the series is too short to estimate."""
-    from scipy.stats import f as f_dist
+def _hc3_f(X, y, cols) -> tuple[float, int, int]:
+    r, V, df = _hc3_parts(X, y, cols)
+    W = float(r @ np.linalg.solve(V, r))
+    return W / len(cols), len(cols), df
 
+
+def select_order(y: np.ndarray, params: dict) -> tuple[int, int] | None:
+    """(lag order p, extra TY lags d_max) for the VAR of the columns of `y`, or None if the series
+    is too short: d_max from ADF/KPSS, p by Hannan-Quinn within the residual-df rule."""
     ts = params["timeseries"]
     nu_min, p_max = int(ts["nu_min"]), int(ts["var"]["p_max"])
-    K, dim_g = len(groups), 1                                    # trend only in the simulation
-    T = y.shape[0]
+    T, K = y.shape
+    dim_g = 1                                                    # trend only in the simulation
     if T < 40:
         return None
     d_max = max(integration_order(y[:, k], ts["i0_rule"]["adf_p_lt"], ts["i0_rule"]["kpss_p_gt"])
@@ -167,7 +169,20 @@ def granger_tests(y: np.ndarray, params: dict, groups: list[str] = GROUPS,
     if not feasible:
         return None
     start = max(feasible) + d_max
-    p = min(feasible, key=lambda q: _hq(y, q + d_max, start))
+    return min(feasible, key=lambda q: _hq(y, q + d_max, start)), d_max
+
+
+def granger_tests(y: np.ndarray, params: dict, groups: list[str] = GROUPS,
+                  tests: list[tuple[str, str]] | None = None) -> dict[tuple[str, str], float] | None:
+    """p-values of the directed tests (default: the six in TESTS) in a VAR of `groups`, or None if
+    the series is too short to estimate."""
+    from scipy.stats import f as f_dist
+
+    K = len(groups)
+    order = select_order(y, params)
+    if order is None:
+        return None
+    p, d_max = order
     X, Y = _lagged(y, p + d_max)
     idx = {g: i for i, g in enumerate(groups)}
     if tests is None:
@@ -580,5 +595,184 @@ def run_granger_options(params: dict, monthly: pd.DataFrame, reps: int = 200,
                .agg(tests_estimable=("tests_estimable", "mean"), fallback=("fallback", "mean"),
                     periods=("periods_used", "median"), H1=("H1", "mean"), H2a=("H2a", "mean"),
                     H2b=("H2b", "mean"), any_test=("any", "mean"), reps=("rep", "count"))
+               .reset_index())
+    return out, summary
+
+
+# ---------------------------------------------------------------------------------------------
+# Multiple imputation of short gaps (decision log 2026-12-08)
+# ---------------------------------------------------------------------------------------------
+def longest_complete_slice(y: np.ndarray) -> slice:
+    """The rows of the longest run with no missing value in any column (as longest_complete_run)."""
+    ok = ~np.isnan(y).any(axis=1)
+    best, cur, best_end = 0, 0, 0
+    for i, v in enumerate(ok):
+        cur = cur + 1 if v else 0
+        if cur > best:
+            best, best_end = cur, i + 1
+    return slice(best_end - best, best_end)
+
+
+def granger_tests_mi(ys: np.ndarray, params: dict, groups: list[str] = GROUPS,
+                     tests: list[tuple[str, str]] | None = None) -> dict[str, dict] | None:
+    """Directed-test p-values combined across the m completed series `ys` (m x T x K), by D1 and D2.
+
+    The lag order and the extra Toda-Yamamoto lags are chosen once, on the average of the completed
+    series, so that every imputation fits the same model (the combining rules need this). Returns
+    {"d1": {test: p}, "d2": {test: p}, "riv": mean relative increase in variance}, or None if the
+    series is too short.
+    """
+    from ..timeseries import mi_pool
+
+    K = len(groups)
+    order = select_order(ys.mean(axis=0), params)
+    if order is None:
+        return None
+    p, d_max = order
+    idx = {g: i for i, g in enumerate(groups)}
+    if tests is None:
+        tests = [t for ts_ in TESTS.values() for t in ts_]
+    parts = {t: ([], [], []) for t in tests}
+    df_com = None
+    for y in ys:
+        X, Y = _lagged(y, p + d_max)
+        for u, v in tests:
+            cols = [2 + (j - 1) * K + idx[u] for j in range(1, p + 1)]
+            r, V, df_com = _hc3_parts(X, Y[:, idx[v]], cols)
+            Q, U, W = parts[(u, v)]
+            Q.append(r)
+            U.append(V)
+            W.append(float(r @ np.linalg.solve(V, r)))
+    out = {"d1": {}, "d2": {}, "riv": []}
+    for t, (Q, U, W) in parts.items():
+        a = mi_pool.d1(np.array(Q), np.array(U), df_com=df_com)
+        out["d1"][t] = a.p
+        out["d2"][t] = mi_pool.d2(np.array(W), k=p).p
+        out["riv"].append(a.riv)
+    out["riv"] = float(np.mean(out["riv"]))
+    return out
+
+
+def run_granger_mi(params: dict, monthly: pd.DataFrame, reps: int = 1000,
+                   d: GrangerDesign = GrangerDesign(), real: np.ndarray | None = None,
+                   splits: tuple[str, ...] | None = None, seed_tag: int = 817
+                   ) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Four-group VAR, main design (sitting months with the two-month fallback): short gaps filled
+    by linear interpolation and by multiple imputation on the SAME simulated data, so the methods
+    are compared replication by replication. Imputed tests are combined by D1 and by D2."""
+    from ..timeseries import impute as mi
+
+    ts = params["timeseries"]
+    min_n, max_miss = int(ts["min_entries_per_group_month"]), float(ts["max_missing_share"])
+    max_gap, alpha = int(ts["interp_max_gap"]), float(ts["holm_alpha"])
+    spec = mi.spec_from_params(params)
+    totals = monthly["n_china_entries"].to_numpy(dtype=float)
+    dd = GrangerDesign(n_months=len(totals), own_ar=d.own_ar, innovation_sd=d.innovation_sd,
+                       entry_sd=d.entry_sd, reps=reps)
+    if splits is None:
+        splits = ("real",) if real is not None else tuple(GROUP_SPLITS)
+    scen = [(split, lead) for split in splits for lead in (0.0, 0.2, 0.4)]
+    root = np.random.SeedSequence([int(params["seed"]), seed_tag])
+    all_tests = [t for ts_ in TESTS.values() for t in ts_]
+    rows = []
+    for s_idx, (split, lead) in enumerate(scen):
+        for rep, ss in enumerate(root.spawn(len(scen))[s_idx].spawn(reps)):
+            rng = np.random.default_rng(ss)
+            n, ybar = _sim_calibrated(rng, totals, split, lead, dd, real if split == "real" else None)
+            y, fallback = build_series(n, ybar, min_n, max_miss)
+            mask = mi.short_gap_mask(y, max_gap)
+            filled = interpolate_gaps(y, max_gap)
+            stretch = longest_complete_slice(filled)
+            base = {"split": split, "lead": lead, "rep": rep, "fallback": fallback,
+                    "periods_used": stretch.stop - stretch.start,
+                    "filled_share": float(mask[stretch].mean())}
+            pvs = {"linear": granger_tests(filled[stretch], params)}
+            ys = mi.impute_series(y, rng, spec, max_gap)[:, stretch]
+            res = granger_tests_mi(ys, params) if mask[stretch].any() else None
+            if res is None and pvs["linear"] is not None and not mask[stretch].any():
+                res = {"d1": pvs["linear"], "d2": pvs["linear"], "riv": 0.0}   # nothing imputed
+            pvs["mi_d1"] = res["d1"] if res else None
+            pvs["mi_d2"] = res["d2"] if res else None
+            for method, pv in pvs.items():
+                row = {**base, "method": method, "estimable": pv is not None,
+                       "riv": res["riv"] if (res and method != "linear") else np.nan}
+                rej = holm(pv, alpha) if pv else {}
+                for h, tests in TESTS.items():
+                    row[h] = any(rej.get(t, False) for t in tests)
+                row["any"] = any(rej.values()) if rej else False
+                # size diagnostic: share of the six tests rejecting at 5%, unadjusted
+                row["raw_rej"] = float(np.mean([pv[t] < 0.05 for t in all_tests])) if pv else np.nan
+                rows.append(row)
+    out = pd.DataFrame(rows)
+    summary = (out.groupby(["split", "lead", "method"], sort=False)
+               .agg(estimable=("estimable", "mean"), fallback=("fallback", "mean"),
+                    periods=("periods_used", "median"), filled_share=("filled_share", "mean"),
+                    riv=("riv", "mean"), raw_rej=("raw_rej", "mean"), H1=("H1", "mean"),
+                    H2a=("H2a", "mean"), H2b=("H2b", "mean"), any_test=("any", "mean"),
+                    reps=("rep", "count"))
+               .reset_index())
+    return out, summary
+
+
+def run_granger_mi_pairwise(params: dict, monthly: pd.DataFrame, real: np.ndarray, reps: int = 1000,
+                            d: GrangerDesign = GrangerDesign(), seed_tag: int = 819
+                            ) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The three two-group VARs (robustness check), real split, main design: short gaps filled by
+    linear interpolation and by multiple imputation on the same data. Each pair uses the columns of
+    the four-group imputations (one imputation model for the whole system) and its own longest
+    complete stretch. Holm runs over the six tests the three pairs give."""
+    from ..timeseries import impute as mi
+
+    ts = params["timeseries"]
+    min_n, max_miss = int(ts["min_entries_per_group_month"]), float(ts["max_missing_share"])
+    max_gap, alpha = int(ts["interp_max_gap"]), float(ts["holm_alpha"])
+    spec = mi.spec_from_params(params)
+    totals = monthly["n_china_entries"].to_numpy(dtype=float)
+    dd = GrangerDesign(n_months=len(totals), own_ar=d.own_ar, innovation_sd=d.innovation_sd,
+                       entry_sd=d.entry_sd, reps=reps)
+    leads = (0.0, 0.2, 0.4)
+    root = np.random.SeedSequence([int(params["seed"]), seed_tag])
+    n_tests = sum(len(t) for t in TESTS.values())
+    rows = []
+    for s_idx, lead in enumerate(leads):
+        for rep, ss in enumerate(root.spawn(len(leads))[s_idx].spawn(reps)):
+            rng = np.random.default_rng(ss)
+            n, ybar = _sim_calibrated(rng, totals, "real", lead, dd, real)
+            y, fallback = build_series(n, ybar, min_n, max_miss)
+            ys_full = mi.impute_series(y, rng, spec, max_gap)
+            pvs, lengths, rivs = {"linear": {}, "mi_d1": {}, "mi_d2": {}}, [], []
+            for u, v in PAIRS:
+                cols = [GROUPS.index(u), GROUPS.index(v)]
+                y2 = y[:, cols]
+                filled = interpolate_gaps(y2, max_gap)
+                st = longest_complete_slice(filled)
+                lengths.append(st.stop - st.start)
+                tests = [(u, v), (v, u)]
+                lin = granger_tests(filled[st], params, groups=[u, v], tests=tests)
+                if lin:
+                    pvs["linear"].update(lin)
+                if mi.short_gap_mask(y2, max_gap)[st].any():
+                    res = granger_tests_mi(ys_full[:, st][:, :, cols], params, groups=[u, v], tests=tests)
+                    if res:
+                        pvs["mi_d1"].update(res["d1"])
+                        pvs["mi_d2"].update(res["d2"])
+                        rivs.append(res["riv"])
+                elif lin:                                   # nothing imputed in this pair's stretch
+                    pvs["mi_d1"].update(lin)
+                    pvs["mi_d2"].update(lin)
+            for method, pv in pvs.items():
+                row = {"lead": lead, "rep": rep, "method": method, "fallback": fallback,
+                       "periods_used": float(np.median(lengths)), "tests_estimable": len(pv) / n_tests,
+                       "riv": float(np.mean(rivs)) if (rivs and method != "linear") else np.nan}
+                rej = holm(pv, alpha) if pv else {}
+                for h, tests in TESTS.items():
+                    row[h] = any(rej.get(t, False) for t in tests)
+                row["any"] = any(rej.values()) if rej else False
+                rows.append(row)
+    out = pd.DataFrame(rows)
+    summary = (out.groupby(["lead", "method"], sort=False)
+               .agg(tests_estimable=("tests_estimable", "mean"), periods=("periods_used", "median"),
+                    riv=("riv", "mean"), H1=("H1", "mean"), H2a=("H2a", "mean"), H2b=("H2b", "mean"),
+                    any_test=("any", "mean"), reps=("rep", "count"))
                .reset_index())
     return out, summary

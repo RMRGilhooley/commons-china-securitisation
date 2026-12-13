@@ -1,0 +1,5 @@
+# vLLM environment for the LLM coders (decision log 2026-12-13). Built afresh in each job on the GPU node's
+# local disk by 05_SRC/hpc/slurm/llm_coders.sbatch, never on the share. The fit test writes the full
+# `pip freeze`, which is committed as llm_requirements.lock.txt and used for every later run.
+vllm==0.35.0
+pyyaml

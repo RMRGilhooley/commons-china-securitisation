@@ -1,10 +1,10 @@
 #!/bin/bash
-# Stage 30_embed on SCRTP GPUs: Qwen3-Embedding-8B on one L40 per task. Runs offline from the weights
-# downloaded once on the login node (python 05_SRC/scripts/30_embed.py --step download).
-# GPU request and Slurm header follow the SCRTP guidance the author received (partition gpu,
-# gres lovelace_l40); keep the number of GPUs in use small.
+# Stage 30_embed on Blythe GPUs: Qwen3-Embedding-8B on one L40 per task. Runs offline from the weights
+# copied from /storage/politics to $SHARE/poukfr/diss_data/models (python 05_SRC/scripts/30_embed.py --step verify).
+# Blythe gpu partition: 16 nodes x 3 L40, 32 CPUs and ~188 GB per node, 2-day limit; the CPU and memory
+# request below is a third of a node. Keep the number of GPUs in use small.
 #
-# Run from the repo root on SCRTP:
+# Run from the repo root on Blythe ($SHARE/poukfr/dissertation):
 #   1) sizing test: one task, a 4,000-window sample of 2010 under several batch settings;
 #      written to embeddings/_test/ and never registered
 #        sbatch --time=01:00:00 --export=ALL,STEP=test,SWEEP=16:16384/32:32768/64:65536 05_SRC/hpc/slurm/embed_array.sbatch
@@ -31,11 +31,11 @@
 set -euo pipefail
 cd "$SLURM_SUBMIT_DIR"
 mkdir -p 05_SRC/hpc/logs
-export DISS_PROFILE=scrtp
-module load PyTorch/2.0-Miniconda3-4.12.0-Python-3.11.3
-source "$HOME/venvs/hansard-sec/bin/activate"
-# Offline: compute jobs never contact Hugging Face; caches stay off the home directory.
-export HF_HOME=/storage/politics/poukfr/diss_data/models/hf_home
+export DISS_PROFILE=blythe
+module load Python/3.11.3-GCCcore-12.3.0
+source /springbrook/share/soc/poukfr/venvs/hansard-sec/bin/activate
+# Offline: compute jobs never contact Hugging Face; caches stay off the home directory (2 GB quota).
+export HF_HOME=/springbrook/share/soc/poukfr/diss_data/models/hf_home
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 
 STEP="${STEP:-shard}"

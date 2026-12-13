@@ -1,0 +1,6 @@
+Make two judgements about the window, following the rubric (favourability is not coded for Net Zero):
+- "relevant": true if the window is relevant to the topic, otherwise false.
+- "securitisation": the level of Securitisation Intensity, from 1 to 5.
+Give the level for every window. If you judge the window not relevant, still give the level you would give if it were relevant.
+Reply with one JSON object and nothing else, in this form:
+{"relevant": true or false, "securitisation": 1 to 5}

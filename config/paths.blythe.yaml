@@ -1,0 +1,11 @@
+profile: blythe
+# Blythe (SCRTP Tier 3 GPU cluster), share directory of group soc. Copied from /storage/politics on 9 Dec 2026
+# (models, interim, derived; rsync checksum pass clean). raw and processed were not copied.
+raw:        "/springbrook/share/soc/poukfr/diss_data/raw"
+interim:    "/springbrook/share/soc/poukfr/diss_data/interim"
+processed:  "/springbrook/share/soc/poukfr/diss_data/processed"
+models:     "/springbrook/share/soc/poukfr/diss_data/models"
+embeddings: "/springbrook/share/soc/poukfr/diss_data/embeddings"
+derived:    "/springbrook/share/soc/poukfr/diss_data/derived"
+outputs:    "${REPO}/06_Outputs"
+logs:       "${REPO}/05_SRC/hpc/logs"

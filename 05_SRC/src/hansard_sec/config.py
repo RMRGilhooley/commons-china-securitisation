@@ -1,6 +1,6 @@
 """Load locked parameters and machine-specific paths.
 
-DISS_PROFILE=local|scrtp selects config/paths.<profile>.yaml (default: local).
+DISS_PROFILE=local|scrtp|blythe selects config/paths.<profile>.yaml (default: local).
 DISS_ROOT overrides the repo root if the package is installed elsewhere.
 """
 from __future__ import annotations
